@@ -13,7 +13,7 @@ h3. Ruby 1.8.7
 * You'll also need to install the "DevKit":http://wiki.github.com/oneclick/rubyinstaller/development-kit if you want hpricot to install
 
 h3. RubyGems
-* Using gem @install [name] --version [version]@, install these gems:
+* Install these gems:
 ** @gem install rails --version 2.3.5@
 ** @gem install json@
 ** @gem install cucumber@
