@@ -13,5 +13,8 @@ GET
 **Requires Authentication:**
 true
 
+**Parameters:**
+none
+
 **Returns:**
 All child records in JSON or XML format
