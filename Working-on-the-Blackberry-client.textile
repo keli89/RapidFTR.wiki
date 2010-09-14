@@ -20,7 +20,7 @@ h3. Blackberry Eclipse plugin
 * Open Eclipse
 * Go to *Help > Install New Software*
 * Click *Add* and set the url to @http://www.blackberry.com/go/eclipseUpdate/3.5/java@
-* When the *Blackberry Java Plugin* category appears, select *only*
+* When the *Blackberry Java Plugin* category appears, select *only these items*:
 ** *Blackberry Java Plugin* (whatever version)
 ** *Blackberry Java JDK* version 4.5.x
 * Enter your Blackberry developer username and password, for inexplicable reasons.
