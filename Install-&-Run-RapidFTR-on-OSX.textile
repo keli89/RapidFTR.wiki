@@ -7,7 +7,7 @@ Rails 2.3.5
 JSON
 Cucumber
 
-You'll also need to 'pull' the code from our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR
+You'll also need to "'pull' the code":http://github.com/guides/setting-up-a-remote-repository-using-github-and-osx from our GitHub Repository:http://github.com/jorgej/RapidFTR
 
 For more details, read the official "CouchDB Read Me":http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup 
 
