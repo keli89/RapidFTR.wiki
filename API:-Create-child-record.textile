@@ -14,8 +14,8 @@ POST
 true
 
 **Parameters:**
-* @ child[ last_known_location ] @  Required
-* @ child[ photo ] @ Required
+* @child[ last_known_location ]@  Required
+* @child[ photo ]@ Required
 * Addition optional fields
 
 **Returns:**
