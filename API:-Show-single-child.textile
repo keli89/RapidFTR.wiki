@@ -5,10 +5,13 @@ Returns a single child record with a specific id.
 http://localhost:3000/children/childid
 
 **Formats:** 
-xml, json
+XML, JSON
 
 **HTTP Method:**
 GET
 
 **Requires Authentication:**
 true
+
+**Returns:**
+A single child record in JSON or XML format
