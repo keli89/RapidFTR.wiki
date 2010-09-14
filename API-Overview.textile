@@ -3,6 +3,6 @@ h2. API Overview
 h4. Children methods
 
 "Show all children":http://wiki.github.com/jorgej/RapidFTR/api-show-all-children
-Show single child
+"Show single child":http://wiki.github.com/jorgej/RapidFTR/api-show-single-child
 Create child record
 Update child record
