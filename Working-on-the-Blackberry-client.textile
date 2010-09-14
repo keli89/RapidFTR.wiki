@@ -13,6 +13,8 @@ h3. Eclipse
 
 h3. Blackberry Eclipse plugin
 
+*None of the installers we've found work- do this through add plugin in Eclipse*
+
 * Register on the Blackberry "development site":https://www.blackberry.com/CorpDevZone/register.do whilst raging against the necessity to do so. This repeatedly crashed when we tried it.
 
 * Open Eclipse
