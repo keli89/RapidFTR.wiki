@@ -1,0 +1,59 @@
+To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
+
+h3. CouchDB 
+* There's a Windows installer "here":http://wiki.apache.org/couchdb/Windows_binary_installer
+* Remember to start it :)
+
+h3. Git
+* "See GitHub's advice here.":http://help.github.com/win-git-installation/
+* Clone our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Then immediately follow the instructions for [[pulling down the git submodules]].
+
+h3. Ruby 1.8.7
+* Try "RubyInstaller":http://rubyinstaller.org/download.html. Make sure you check the "add Ruby to path..." checkbox
+* You'll also need to install the "DevKit":http://wiki.github.com/oneclick/rubyinstaller/development-kit if you want hpricot to install
+
+h3. RubyGems
+* Using gem @install [name] --version [version]@, install these gems:
+** @gem install rails --version 2.3.5@
+** @gem install json@
+** @gem install cucumber@
+** @gem install cucumber-rails@
+** @gem install webrat@
+** @gem install hpricot --platform mswin32@
+** Then use "these ridiculous instructions":http://dlfaquifer.blogspot.com/2007/10/getting-libxml-ruby-working-under.html to get libxml working. 
+** @gem install prawn@
+** @gem install pdf-reader@
+** @gem install fastercsv@
+
+...Then do the same for any other dependencies we've missed
+
+*Don't* run @rake gems:install@ because Windows will screw it all up.
+
+h3. Set up the database
+
+Move to the root of the RapidFTR project directory, and run the following.
+
+@rake couchdb:create@ # to create dev databases
+@rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
+@rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
+
+Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
+
+h2. To run RapidFTR:
+
+From the command line, go to the folder where your GitHub repo is and enter this command:
+@./script/server@
+
+Open CouchDBX
+
+in a browser, go to: 
+"http://localhost:3000/children":http://localhost:3000/children
+"http://localhost:3000/users/":http://localhost:3000/users/
+
+CouchDB itself should be running here: "http://localhost:5984":http://localhost:5984
+You should also be able to see the built-in database admin tool, Futon, here: "http://localhost:5984/_utils/":http://localhost:5984/_utils/
+
+h2. Cucumber & RSPEC Tests:
+
+To run cucumber tests, type in the command line: 'cucumber'
+To run rspec tests, type in the command line: 'rake spec'
