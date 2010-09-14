@@ -1,5 +1,5 @@
 **Description:**
-Updates a new child record in the system
+Updates a child record in the system
 
 **URL:**
 http://localhost:3000/children/childid
