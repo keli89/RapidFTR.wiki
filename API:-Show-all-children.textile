@@ -1,0 +1,15 @@
+h2. Show all children
+
+Returns all child records in the system.
+
+**URL:**
+http://localhost:3000/children
+
+**Formats:** 
+xml, json
+
+**HTTP Method:**
+GET
+
+**Requires Authentication:**
+true
