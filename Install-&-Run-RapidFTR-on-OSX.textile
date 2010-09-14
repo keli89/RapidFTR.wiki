@@ -28,7 +28,7 @@ Move to the root of the RapidFTR project directory, and run the following.
 @rake gems:install@ # to install runtime gem dependencies
 @rake couchdb:create@ # to create dev databases
 @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
-@rake db:seeds@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
+@rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
 
 Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
 
