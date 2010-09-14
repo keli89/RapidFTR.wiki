@@ -2,4 +2,4 @@ Welcome to the RapidFTR wiki!
 
 "Install & Run RapidFTR on OSX":http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-osx
 
-[[Install & Run RapidFTR on Linux]]
+"Install & Run RapidFTR on Linux":http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-linux
