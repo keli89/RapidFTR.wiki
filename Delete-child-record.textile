@@ -15,3 +15,6 @@ true
 
 **Parameters:**
 none
+
+**Returns:**
+Not implemented yet
