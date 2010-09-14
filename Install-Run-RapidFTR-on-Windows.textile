@@ -1,4 +1,4 @@
-*Tested on Windows XP*
+*TESTED ON WINDOWS XP*
 
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
