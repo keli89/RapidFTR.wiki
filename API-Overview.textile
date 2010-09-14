@@ -1,1 +1,8 @@
-stuff
+h2. API Overview
+
+h4. Children methods
+
+Show all children
+Show single child
+Create child record
+Update child record
