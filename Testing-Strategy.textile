@@ -10,7 +10,13 @@ As this is an open source project with many different contributors, we consider 
 
 h3. Writing tests to guide bug fixing
 
-* Any defects that creep up can be captured on the "Default Wall" in Mingle or the GitHub bug tracker to be picked up by developers and fixed.   Automation tests should be written if possible as part of the fix.  A story should be closed only after all the major defects against the story have been fixed.
+* Any defects that creep up can be captured on the "Default Wall" in Mingle or the GitHub bug tracker to be picked up by developers and fixed.   
+* Automation tests should be written as part of the fix, unless there's a valid reason not to. A highly recommended approach is:
+** Write an automated test which exposes the defect
+** Make sure the test fails
+** Fix the defect
+** Make sure the test passes
+* A story should be closed only after all the major defects against the story have been fixed.
 
 h3. Testing Non-Functional Requirements (Performance & Load):
 
