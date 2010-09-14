@@ -3,4 +3,4 @@ h4. Children methods
 "Show all children":http://wiki.github.com/jorgej/RapidFTR/api-show-all-children
 "Show single child":http://wiki.github.com/jorgej/RapidFTR/api-show-single-child
 "Create child record":http://wiki.github.com/jorgej/RapidFTR/api-create-child-record
-Update child record
+"Update child record":http://wiki.github.com/jorgej/RapidFTR/api-update-child-record
