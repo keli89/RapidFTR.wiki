@@ -71,8 +71,6 @@ From the command line, go to the folder where your GitHub repo is stored in and 
 
 Each time a new database is committed to code (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
 
-As part of deploying the system for the first time, an admin should automatically be created with username Admin and default password as password. 
-
 
 
 h2. To run RapidFTR:
