@@ -1,0 +1,14 @@
+h1. Current strategy
+
+For the time being we are taking a rather simplistic approach to authentication. There are quite possibly some bad practices here, which we'd like to be made aware of!
+
+When a user logs in a session is created by the system and stored in couchdb. The client is redirected to a resource representing that session, and the session token is also added to the client's cookies. Whenever a client tries to access any part of the site the system checks for a valid session token in the Authorization: http header, and then in the cookies, and then pulls the session out of couchdb.
+
+h2. Cookies
+
+The session token is stored in the rftr_session_token cookie
+
+h2. Authorization HTTP header
+
+A client can optionally send their session token within the Authorization HTTP header, using a custom 'RFTR_Token' scheme. A typical header would look like this:
+<pre>Authorization: RFTR_Token 3e4c33bdd92feae8be0f7824886bb531</pre>
