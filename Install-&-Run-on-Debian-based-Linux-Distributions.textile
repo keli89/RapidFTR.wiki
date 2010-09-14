@@ -16,7 +16,7 @@ h4. Apt
 h4. Gems
 
 @sudo gem install rails -v '2.3.5'@
-@sudo gem install json@
+@sudo gem install json rspec cucumber@
 
 h3. Awesome!
 
