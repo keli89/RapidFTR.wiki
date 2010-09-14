@@ -1,7 +1,7 @@
 To create the required CouchDB databases and a seed admin users, run the following rake tasks from the project root:
 
-rake couchdb:create
-rake couchdb:create RAILS_ENV=cucumber
-rake db:seed
+@rake couchdb:create@
+@rake couchdb:create RAILS_ENV=cucumber@
+@rake db:seed@
 
 the default seeded user credentials at the moment are rapidftr/rapidftr
