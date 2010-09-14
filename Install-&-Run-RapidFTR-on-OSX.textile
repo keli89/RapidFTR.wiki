@@ -2,6 +2,7 @@ To get RapidFTR running on your machine while it's in a dev environment, you'll 
 
 h3. CouchDB 
 * We recommend "CouchDBX":http://janl.github.com/couchdbx/
+* As of Sept 8 2010 version 1.0 of couchDB is NOT support. Please use 0.11 or lower.
 
 h3. Git
 * "See GitHub's advice here.":http://help.github.com/mac-git-installation/
