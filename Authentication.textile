@@ -17,3 +17,8 @@ h2. Handling Authentication failures
 * If a client requests an HTML representation of a resource and does not supply a token they will be redirected to the login page
 * If a client requests a non-HTML representation of a resource (e.g. json, xml) they will be shown a 401 Unauthorized error response
 * If a client provides an invalid token (by header or by cookie) they will be shown a 401 Unauthorized error response
+
+h2. Authenticating with curl
+
+You can use commands along the lines of:
+<pre>curl -H "Authorization: RFTR_Token 3e4be58e2a2c314ad46b646bee4a4126" http://localhost:3000/sessions/3e4be58e2a2c314ad46b646bee4a4126.json</pre>
