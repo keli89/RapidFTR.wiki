@@ -1,7 +1,7 @@
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
 CouchDB 
-Ruby 1.8.6 / 1.8.7
+Ruby 1.8.6 / 1.8.7 (WARNING: 1.8.7 isn't brilliant on OSX)
 Gems
 Rails 2.3.5
 JSON
