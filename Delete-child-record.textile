@@ -1,0 +1,17 @@
+**Description:**
+Deletes a child record in the system
+
+**URL:**
+http://localhost:3000/children/childid
+
+**Formats:** 
+xml, json
+
+**HTTP Method:**
+DELETE
+
+**Requires Authentication:**
+true
+
+**Parameters:**
+none
