@@ -20,5 +20,8 @@ h2. Handling Authentication failures
 
 h2. Authenticating with curl
 
-You can use commands along the lines of:
-<pre>curl -H "Authorization: RFTR_Token 3e4be58e2a2c314ad46b646bee4a4126" http://localhost:3000/sessions/3e4be58e2a2c314ad46b646bee4a4126.json</pre>
+To authenticate you can use:
+<pre>curl http://localhost:3000/sessions.json -d "user_name=rapidftr&password=rapidftr"</pre>
+which should return a json representation of the session you just created, including the session id. Then you can use commands along the lines of:
+<pre>curl -H "Authorization: RFTR_Token 3e4be58e2a2c314ad46b646bee4a4126" http://localhost:3000/children.json</pre>
+to access resources that require authentication. Obviously you should replace that session token with the one returned by your initial POST to the sessions resource above.
