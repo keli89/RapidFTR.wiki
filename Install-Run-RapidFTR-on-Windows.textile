@@ -19,6 +19,7 @@ h3. RubyGems
 * Install these gems:
 ** @gem install rails --version 2.3.5@
 ** @gem install json@
+** @gem install gherkin@
 ** @gem install cucumber@
 ** @gem install cucumber-rails@
 ** @gem install webrat@
