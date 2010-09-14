@@ -1,0 +1,14 @@
+**Description:**
+Returns a single child record with a specific id.
+
+**URL:**
+http://localhost:3000/children/childid
+
+**Formats:** 
+xml, json
+
+**HTTP Method:**
+GET
+
+**Requires Authentication:**
+true
