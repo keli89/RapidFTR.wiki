@@ -1,4 +1,4 @@
-[[RubyMine]]
+[[Ruby on Rails]]
 
 [[CouchDB]]
 
