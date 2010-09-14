@@ -1,0 +1,26 @@
+h3. Windows
+
+* The Eclipse Blackberry plugin is only officially supported on Windows *XP* and *Vista*. Windows 7 appears to work, but at your own risk.
+
+h3. Eclipse
+
+* If you don't have one already, download a lightweight version of Eclipse. "This one will do":http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/galileo/SR2/eclipse-java-galileo-SR2-win32.zip
+* Unzip it somewhere
+
+h3. Blackberry Eclipse plugin
+
+* Register on the Blackberry "development site":https://www.blackberry.com/CorpDevZone/register.do whilst raging against the necessity to do so.
+
+* Open Eclipse
+* Go to *Help > Install New Software*
+* Click *Add* and set the url to @http://www.blackberry.com/go/eclipseUpdate/3.5/java@
+* When the *Blackberry Java Plugin* category appears, select *only*
+** *Blackberry Java Plugin* (whatever version)
+** *Blackberry Java JDK* version 4.5.x
+
+We use version 4.5.x in order to be as backwards compatible with old Blackberries as we can. We'd go back as far as 4.2.x if we could, but the project already uses 4.5+ specific components.
+
+h3. Create an Eclipse project
+
+
+ 
