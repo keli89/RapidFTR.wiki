@@ -1,5 +1,3 @@
-h2. API Overview
-
 h4. Children methods
 
 "Show all children":http://wiki.github.com/jorgej/RapidFTR/api-show-all-children
