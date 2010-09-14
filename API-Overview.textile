@@ -12,4 +12,4 @@ Search
 
 h4. API Javascript Test
 
-How to run JSpec tests
+"How to run JSpec tests":http://wiki.github.com/jorgej/RapidFTR/how-to-run-jspec-tests
