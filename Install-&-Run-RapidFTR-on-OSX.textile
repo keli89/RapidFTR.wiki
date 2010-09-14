@@ -42,8 +42,13 @@ If it's not 1.8.7, install it using macports
 
 *Cucumber:*
 'sudo gem install cucumber'
+'sudo gem install cucumber-rails'
 
+*Webrat:*
+'sudo gem install webrat'
 
+*Hpricot:*
+'sudo gem install hpricot'
 
 h3. STEP 3:
 
