@@ -44,9 +44,12 @@ From the command line, go to the folder where your GitHub repo is and enter this
 
 Open CouchDBX
 
-in a browser, go to: 
+in a browser, go to:
+
 "http://localhost:3000/children":http://localhost:3000/children
 "http://localhost:3000/users/":http://localhost:3000/users/
+
+*username*: rapidftr *password*: rapidftr
 
 CouchDB itself should be running here: "http://localhost:5984":http://localhost:5984
 You should also be able to see the built-in database admin tool, Futon, here: "http://localhost:5984/_utils/":http://localhost:5984/_utils/
