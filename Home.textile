@@ -11,7 +11,7 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 "Install & Run RapidFTR on Windows":http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-windows
 
-[[Working on the Blackberry client]]
+"Working on the Blackberry client":http://wiki.github.com/jorgej/RapidFTR/working-on-the-blackberry-client
 
 [[Testing Strategy]]
 
