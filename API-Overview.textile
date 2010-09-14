@@ -1,3 +1,7 @@
+h4. Authentication
+
+Authenticate
+
 h4. Children methods
 
 "Show all child records":http://wiki.github.com/jorgej/RapidFTR/api-show-all-children
