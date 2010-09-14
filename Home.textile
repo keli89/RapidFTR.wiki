@@ -9,7 +9,7 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 "Install & Run RapidFTR on Linux":http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-linux
 
-[[Install Run RapidFTR on Windows]]
+"Install & Run RapidFTR on Windows": http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-windows
 
 [[Testing Strategy]]
 
