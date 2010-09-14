@@ -1,1 +1,5 @@
 Welcome to the RapidFTR wiki!
+
+[[Install & Run RapidFTR on OSX]]
+
+[[Install & Run RapidFTR on Linux]]
