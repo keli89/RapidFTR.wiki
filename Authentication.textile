@@ -12,3 +12,8 @@ h2. Authorization HTTP header
 
 A client can optionally send their session token within the Authorization HTTP header, using a custom 'RFTR_Token' scheme. A typical header would look like this:
 <pre>Authorization: RFTR_Token 3e4c33bdd92feae8be0f7824886bb531</pre>
+
+h2. Handling Authentication failures
+* If a client requests an HTML representation of a resource and does not supply a token they will be redirected to the login page
+* If a client requests a non-HTML representation of a resource (e.g. json, xml) they will be shown a 401 Unauthorized error response
+* If a client provides an invalid token (by header or by cookie) they will be shown a 401 Unauthorized error response
