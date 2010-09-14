@@ -9,3 +9,7 @@ h4. Children methods
 h4. Search methods
 
 Search
+
+h4. API Javascript Test
+
+How to run JSpec tests
