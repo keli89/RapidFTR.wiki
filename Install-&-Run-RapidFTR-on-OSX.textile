@@ -9,42 +9,51 @@ Cucumber
 
 You'll also need to 'pull' the code from our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR
 
-For more details, read the official CouchDB Read Me: http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup
+For more details, read the official "CouchDB Read Me":http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup 
+
+h2. How To Install and Run on MAC OSX:
+
+
+h3. STEP 1:
+
+Download and install "MacPorts":http://www.macports.org/
+Download and install "CouchDBX":http://janl.github.com/couchdbx/
 
 
 
-For MAC OSX:
+h3. STEP 2:
 
-STEP 1
-Download and install MacPorts: http://www.macports.org/
-Download and install CouchDBX: http://janl.github.com/couchdbx/
+Then run these commands from Terminal or Command Line:
 
-STEP 2
-Then, from Terminal or Command Line:
-Ruby: 
+*Ruby:*
 To check version: 'ruby -v'
 If it's not 1.8.7, install it using macports
 'sudo port install ruby'
 
-Gems: 
+*Gems:* 
 'sudo rake gems:install'
 'sudo port install rb-rubygems'
 
-Rails: 
+*Rails:*
 'sudo rake gems:install'
 
-Json: 
+*JSON*
 'sudo gem install json'
 
-Cucumber: 
+*Cucumber:*
 'sudo gem install cucumber'
 
 
-STEP 3
+
+h3. STEP 3:
+
 Do this once MacPorts is installed:
 'sudo port install rb-libxml2 libxml2'
  
-STEP 4
+
+
+h3. STEP 4:
+
 To install your CouchDB database:
 From the command line, go to the folder where your GitHub repo is stored in and enter these commands:
 'rake couchdb:create'
@@ -54,21 +63,22 @@ Each time a new database is committed to code (this won't happen often) you'll h
 
 
 
-To run RapidFTR:
+h2. To run RapidFTR:
+
 From the command line, go to the folder where your GitHub repo is and enter this command:
 './script/server'
 
 Open CouchDBX
 
 in a browser, go to: 
-http://localhost:3000/children
-http://localhost:3000/users/
+"http://localhost:3000/children":http://localhost:3000/children
+"http://localhost:3000/users/":http://localhost:3000/users/
 
-CouchDB itself should be running here: http://localhost:5984
-You should also be able to see the built-in database admin tool, Futon, here: http://localhost:5984/_utils/ 
+CouchDB itself should be running here: "http://localhost:5984":http://localhost:5984
+You should also be able to see the built-in database admin tool, Futon, here: "http://localhost:5984/_utils/":http://localhost:5984/_utils/
 
 
-Cucumber & RSPEC Tests:
+h2. Cucumber & RSPEC Tests:
 
 To run cucumber tests, type in the command line: 'cucumber'
 To run rspec tests, type in the command line: 'rake spec'
