@@ -4,6 +4,7 @@ h4. Children methods
 "Show single child record":http://wiki.github.com/jorgej/RapidFTR/api-show-single-child
 "Create child record":http://wiki.github.com/jorgej/RapidFTR/api-create-child-record
 "Update child record":http://wiki.github.com/jorgej/RapidFTR/api-update-child-record
+Delete child record
 
 h4. Search methods
 
