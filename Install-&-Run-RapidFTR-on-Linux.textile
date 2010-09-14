@@ -10,3 +10,6 @@ Cucumber
 You'll also need to 'pull' the code from our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Also make sure you've followed the instructions for [[pulling down the git submodules]].
 
 For more details, read the official "CouchDB Read Me":http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup 
+
+[[Install & Run on RPM-based Linux Distributions]]
+[[Install & Run on Debian-based Linux Distributions]]
