@@ -1,0 +1,21 @@
+**Description:**
+Returns a token (rftr_session_token) in the cookie header upon authentication.
+
+**URL:**
+http://localhost:3000/sessions
+
+**Formats:** 
+XML, JSON
+
+**HTTP Method:**
+POST
+
+**Requires Authentication:**
+false
+
+**Parameters:**
+@user_name@
+@password@
+
+**Returns:**
+Auth token in cookie header to be used in following API calls
