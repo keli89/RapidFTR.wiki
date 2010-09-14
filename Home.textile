@@ -6,6 +6,8 @@ Welcome to the RapidFTR wiki!  Get more information on the project website: "htt
 
 "Install & Run RapidFTR on Linux":http://wiki.github.com/jorgej/RapidFTR/install-run-rapidftr-on-linux
 
+[[Testing Strategy]]
+
 [[Architectural overview]]
 
 [[Tools being used]]
