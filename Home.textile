@@ -10,4 +10,4 @@ Welcome to the RapidFTR wiki!  Get more information on the project website: "htt
 
 [[API]]
 
-Where's the build server?
+"Build Server":http://ci.rapidftr.com:8111/
