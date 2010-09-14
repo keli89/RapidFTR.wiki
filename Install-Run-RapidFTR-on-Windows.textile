@@ -1,3 +1,5 @@
+h1. This has only been tested on Windows XP
+
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
 h3. CouchDB 
