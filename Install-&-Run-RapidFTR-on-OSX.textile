@@ -1,77 +1,36 @@
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
-CouchDB 
-Ruby 1.8.6 / 1.8.7 (WARNING: 1.8.7 isn't brilliant on OSX)
-Gems
-Rails 2.3.5
-JSON
-Cucumber
+h3. CouchDB 
+* We recommend "CouchDBX":http://janl.github.com/couchdbx/
 
-You'll also need to 'pull' the code from our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Also make sure you've followed the instructions for [[pulling down the git submodules]]
+h3. Git
+* "See GitHub's advice here.":http://help.github.com/mac-git-installation/
+* Clone our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Then immediately follow the instructions for [[pulling down the git submodules]].
 
-For more details, read the official "CouchDB Read Me":http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup 
+h3. [Optional] A newer version of libxml2.
+* Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX. Macports is a quick way to get a newer version (@sudo port install libxml2@).
 
-h2. How To Install and Run on MAC OSX:
+h3. Ruby 1.8.6 / 1.8.7 (WARNING: 1.8.7 isn't brilliant on OSX)
+* We recommend "RVM":http://rvm.beginrescueend.com/. Even if you're ok with the system version of Ruby, a dedicated RVM gemset for RapidFTR is recommended.
 
+h3. RubyGems
+* See above regarding RVM gemsets. Once you've got RubyGems going, here are the gems to install:
+** Rails 2.3.5
+** json
+** cucumber
+** cucumber-rails
+** webrat
+** hpricot
+** libxml-ruby (or instead, @sudo port install rb-libxml2@)
 
-h3. STEP 1:
+Move to the root of the RapidFTR project directory, and run the following.
 
-Download and install "MacPorts":http://www.macports.org/
-Download and install "CouchDBX":http://janl.github.com/couchdbx/
-
-
-
-h3. STEP 2:
-
-Then run these commands from Terminal or Command Line:
-
-*Ruby:*
-To check version:  
-@ruby -v@
-
-If it's not 1.8.7, install it using macports
-@sudo port install ruby@
-
-*JSON*
-@sudo gem install json@
-
-Then type 
-@cd RapidFTR@
-
-*Gems:* 
-@sudo rake gems:install@
-@sudo port install rb-rubygems@
-
-*Rails:*
-@sudo rake gems:install@
-
-*Cucumber:*
-@sudo gem install cucumber@
-@sudo gem install cucumber-rails@
-
-*Webrat:*
-@sudo gem install webrat@
-
-*Hpricot:*
-@sudo gem install hpricot@
-
-h3. STEP 3:
-
-Do this once MacPorts is installed:
-@sudo port install rb-libxml2 libxml2@
- 
-
-
-h3. STEP 4:
-
-To install your CouchDB database:
-From the command line, go to the folder where your GitHub repo is stored in and enter these commands:
+@rake gems:install@
 @rake couchdb:create@
 @rake couchdb:create RAILS_ENV=cucumber@
+@rake db:seeds@ # to create a default admin user, rapidftr/rapidftr
 
-Each time a new database is committed to code (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
-
-
+Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
 
 h2. To run RapidFTR:
 
