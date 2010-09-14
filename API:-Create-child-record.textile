@@ -1,0 +1,19 @@
+**Description:**
+Creates a new child record in the system
+
+**URL:**
+http://localhost:3000/children
+
+**Formats:** 
+xml, json
+
+**HTTP Method:**
+POST
+
+**Requires Authentication:**
+true
+
+**Parameters:**
+* @last_known_location@  Required
+* @photo@ Required
+* Addition optional fields
