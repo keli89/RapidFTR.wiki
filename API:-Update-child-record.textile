@@ -17,4 +17,4 @@ true
 * Updated fields
 
 **Returns:**
-* Updated child record in JSON or XML format
+Updated child record in JSON or XML format
