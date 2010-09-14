@@ -14,7 +14,7 @@ PUT
 true
 
 **Parameters:**
-* Updated fields as @child[ fieldname1 ], child[ fieldname2 ]@
+Updated fields as @child[ fieldname1 ], child[ fieldname2 ]@
 
 **Returns:**
 Updated child record in JSON or XML format
