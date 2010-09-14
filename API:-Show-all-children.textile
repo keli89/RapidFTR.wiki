@@ -1,5 +1,4 @@
-h2. Show all children
-
+**Description:**
 Returns all child records in the system.
 
 **URL:**
