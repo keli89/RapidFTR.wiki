@@ -5,7 +5,7 @@ Returns all child records in the system.
 http://localhost:3000/children
 
 **Formats:** 
-xml, json
+XML, JSON
 
 **HTTP Method:**
 GET
