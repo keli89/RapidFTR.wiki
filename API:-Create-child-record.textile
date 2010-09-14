@@ -5,7 +5,7 @@ Creates a new child record in the system
 http://localhost:3000/children
 
 **Formats:** 
-xml, json
+XML, JSON
 
 **HTTP Method:**
 POST
@@ -14,6 +14,9 @@ POST
 true
 
 **Parameters:**
-* @child[ last_known_location ]@  Required
-* @child[ photo ]@ Required
+* @ child[ last_known_location ] @  Required
+* @ child[ photo ] @ Required
 * Addition optional fields
+
+**Returns:**
+New child record in JSON or XML format
