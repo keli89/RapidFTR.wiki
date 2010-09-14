@@ -1,16 +1,18 @@
-A good testing strategy ensures that defects are discovered as early in the developmental cycle as possible.
+RapidFTR has been built following Behaviour-Driven Development practices using Cucumber and RSpec, and the hope is that contributors will continue to follow these practices.  To briefly sum up our development process and testing strategy:
 
-* Stories should be analyzed and written in such a way that any gaps and ambiguities in the requirements have been flushed out and questions such as whether the story is testable have been addressed.  
-	
-* Acceptance tests (both manual and automation) are written for the story covering as many scenarios as possible (viz. edge cases, positive & negative paths ) based on the requirements.  This should be done before a story is made available to developers, as it makes their lives a lot easier. 
+Stories (all viewable in "Mingle":https://minglehosting.thoughtworks.com/unicef/projects/rapidftr/cards/grid?color_by=Story+Priority&filters[]=[Type][is][Story]&filters[]=[Platform][is][Web+app]&grid_sort_by=Story+Priority&group_by=status&lanes=New%2CIn+Dev%2CIn+QA%2CAwaiting+Deployment%2CDeployed&page=1&tab=Story+Wall) marked ready to be picked up by developers should already have some acceptance criteria attached to them.  These can be used the developer as guidance for what needs to be done for the story to be complete.  These acceptance criteria will make a good basis for defining a number of acceptance tests, using "Cucumber":http://cukes.info.  (If you don't have Mingle access yet, then see the bottom of this page for an example of a story's acceptance criteria.)
 
-* Automation tests should be written in Cucumber using Ruby Mine.  These tests need to be successfully up and running as part of the build by the time the story is completed by the developers.  The best way of implementing these tests would be by pairing with the developers on their machines.
+A Cucumber test should be created before any new code is added to the system.  (If new to Cucumber, have a look at our existing Cucumber tests in RapidFTR/features for examples, and study the Cucumber documentation.)  A failing Cucumber test will help guide you decide what code needs to be written.  Start with a single complete Cucumber test, run it to see it fail (and the reason why) then make it pass one step at a time by writing code.  (Remember to frequently rerun the whole suite of Cucumber tests to make sure your changes haven't broken other functionality!)  Once a cucumber test is passing successfully, (check in?) then write the next cucumber test required to make sure all acceptance criteria on the story are covered.
 
-* Once the developers have finished their bit, the story ideally needs to be tested on a "production like" environment covering all the acceptance tests.  Regression testing (mainly areas which are not covered under automation tests) would be good to check system integrity.
+When writing code to make each step of a Cucumber test pass, we use RSpec:"http://rspec.info/" tests to drive out those changes.  (Rspec tests are unit tests- they specify the behaviour of individual objects, e.g. models, controllers, and views.)  Sometimes the implementation of some of that code can be so trivial that it isn't worth writing an RSpec test around it.  Also, the fact that the Cucumber test has been made to pass is confirmation enough that this code is correct.  So in this case we wouldn't expect a developer to necessarily have RSpec tests for everything in their views and/or controllers.  (Untested model code is not something we would expect!)  
+
+As this is an open source project with many different contributors, we consider good test coverage very important to maintain a fully working system at all times.  Please help us by having your code submissions accompanied by Cucumber and/or RSpec tests that verifies that code does what it should.  Having well named tests will really help us too.  
+
+h3. Writing tests to guide bug fixing
 
 * Any defects that creep up can be captured on the "Default Wall" in Mingle or the GitHub bug tracker to be picked up by developers and fixed.   Automation tests should be written if possible as part of the fix.  A story should be closed only after all the major defects against the story have been fixed.
 
-h3.Testing Non-Functional Requirements (Performance & Load):
+h3. Testing Non-Functional Requirements (Performance & Load):
 
 * As the system evolves over time, we need to ensure that the user experience in terms of page load response time (Performance) is up to the expectations.  At the same time we should ensure that the system does not crash when the number of hits exceed a certain limit (Load). It is ideal to have a separate performance environment for these kind of testing.
 
@@ -19,7 +21,7 @@ h3.Testing Non-Functional Requirements (Performance & Load):
 * The user interface and user experience should be verified against the design specifications. Testing the application across well known browsers is highly recommended to ensure compatibility.
 
 
-h3.Sample Story along with acceptance tests:
+h3. Sample Story along with acceptance tests:
 
 
 <b>Story #41 Edit a user's details</b>
