@@ -12,6 +12,6 @@ Welcome to the RapidFTR wiki!  Get more information on the project website: "htt
 
 [[Tools being used]]
 
-[[API]]
+"API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
 
 "Build Server":http://ci.rapidftr.com:8111/
