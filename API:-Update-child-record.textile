@@ -5,7 +5,7 @@ Updates a child record in the system
 http://localhost:3000/children/childid
 
 **Formats:** 
-xml, json
+XML, JSON
 
 **HTTP Method:**
 PUT
@@ -15,3 +15,6 @@ true
 
 **Parameters:**
 * Updated fields
+
+**Returns:**
+* Updated child record in JSON or XML format
