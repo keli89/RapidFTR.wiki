@@ -44,9 +44,8 @@ h3. Step 3. Install Rails using Rubygems
 
 @sudo gem install rails -v '2.3.5'@ (Check syntax....)
 
-Also install the json gem
-@sudo gem install json@
-
+Also install the json, rspec and cucumber gems
+@sudo gem install json rspec cucumber@
 
 h3. Step 4. Install CouchDB
 
