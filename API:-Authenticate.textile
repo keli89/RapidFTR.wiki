@@ -18,4 +18,5 @@ false
 @password@
 
 **Returns:**
-Auth token in cookie header to be used in following API calls
+Auth token in cookie header to be used in following API calls. Token should be used in the Authorization request header of the calls:
+@request.setRequestHeader('Authorization', "RFTR_Token " + token)@
