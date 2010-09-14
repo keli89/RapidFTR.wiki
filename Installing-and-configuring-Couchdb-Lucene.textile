@@ -5,7 +5,7 @@
 2. Copy couchdb-lucene to somewhere sensible and edit the "conf/couchdb-lucene.ini" if need be, for dev the settings should be fine as they are.
 @sudo mv couchdb-lucene-0.5.5 /opt/couchdb-lucene@
 
-3. Modify your couchdb configuration so that it is capable of communicating with couchdb-lucene, you will need to add or uncomment sections for "external" and "httpd_db_handlers" as follows.  The first adds a definition for the external python hook, the second tells couch to pass requests on to the couchdb-lucene for fti (Full-Text Indexing).
+3. Modify your couchdb configuration so that it is capable of communicating with couchdb-lucene, you will need to add or uncomment sections for "external" and "httpd_db_handlers" as follows.  The first adds a definition for the external python hook, the second tells couch to pass requests on to the couchdb-lucene for fti (Full-Text Indexing). <b>You should not remove existing entries for the handlers.</b>
 <pre>
 [external]
 fti=/usr/bin/python /opt/couchdb-lucene/tools/couchdb-external-hook.py
