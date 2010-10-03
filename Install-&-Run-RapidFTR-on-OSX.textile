@@ -22,7 +22,7 @@ h3. [Optional] Install rvm and create and use a gemset
 * Follow RVM's "install instructions":http://rvm.beginrescueend.com/rvm/install/.
 * Install ruby 1.8.6 (@rvm install 1.8.6@) and switch the current shell to use this version (@rvm use 1.8.6@).
 * Create a gemset for RapidFTR (@rvm gemset create rapid_ftr@) and switch to use it (@rvm gemset use rapid_ftr@).
-* If you now run (@rvm info@), it should show your GEM_HOME with rapid_ftr at the end, for example (@GEM_HOME:     "/Users/name/.rvm/gems/ruby-1.8.6-p399@rapid_ftr"@)
+* If you now run (@rvm info@), it should show your GEM_HOME with rapid_ftr at the end, for example (GEM_HOME:     "/Users/name/.rvm/gems/ruby-1.8.6-p399@rapid_ftr")
 * Running (@gem list@) should show no, or very few gems. I have only rake.
 
 h3. RubyGems
