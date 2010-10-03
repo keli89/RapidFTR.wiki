@@ -30,7 +30,7 @@ Once you've got RubyGems going, you need to *gem install bundler*. Bundler will 
 
 Move to the root of the RapidFTR project directory, and run the following.
 
-@bundle install@ # to retrieve gems based on the bundler config
+@bundle install@ # to retrieve gems based on the *Gemfile*
 @rake gems:install@ # to install runtime gem dependencies
 @rake couchdb:create@ # to create dev databases
 @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
