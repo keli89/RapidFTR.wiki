@@ -34,6 +34,7 @@ h3. RubyGems
 ** webrat
 ** hpricot
 ** libxml-ruby (or, if you have macports, you can @sudo port install rb-libxml2@)
+** bundler
 
 Move to the root of the RapidFTR project directory, and run the following.
 
