@@ -26,15 +26,7 @@ h3. [Optional] Install rvm and create and use a gemset
 * Running (@gem list@) should show no, or very few gems. I have only rake.
 
 h3. RubyGems
-* Once you've got RubyGems going, here are the gems to install:
-** Rails 2.3.5
-** json (1.4.6 or later)
-** cucumber
-** cucumber-rails
-** webrat
-** hpricot
-** libxml-ruby (or, if you have macports, you can @sudo port install rb-libxml2@)
-** bundler
+Once you've got RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
 
 Move to the root of the RapidFTR project directory, and run the following.
 
