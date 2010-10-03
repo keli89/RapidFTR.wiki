@@ -9,11 +9,10 @@ h3. Git
 * Clone our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR.
 
 h3. [Optional] A newer version of libxml2.
-* Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX. Macports is a quick way to get a newer version (@sudo port install libxml2@).
+* Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX. Macports is a quick way to get a newer version (@sudo port install libxml2@). _Consider running (@sudo port selfupdate@) first to ensure you get the latest version available._
 
 h3. ImageMagick
-* For Mac OS X 10.5 or earlier, you'll need to run 'sudo port selfupdate'.
-* Run 'sudo port install imagemagick'
+* Macports is a quick way to get ImageMagick (@sudo port install imagemagick@). _Consider running (@sudo port selfupdate@) first to ensure you get the latest version available._
 
 h3. Ruby 1.8.6 / 1.8.7 (WARNING: 1.8.7 isn't brilliant on OSX. So use 1.8.6 if possible.)
 * The system version of Ruby works with RapidFTR. That being said... 
