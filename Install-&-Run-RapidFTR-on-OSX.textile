@@ -26,17 +26,14 @@ h3. [Optional] Install rvm and create and use a gemset
 * Running (@gem list@) should show no, or very few gems. I have only rake.
 
 h3. RubyGems
-Once you've got RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
-
-Move to the root of the RapidFTR project directory, and run the following.
-
-@bundle install@ # to retrieve gems based on the *Gemfile*
-@rake gems:install@ # to install runtime gem dependencies
-@rake couchdb:create@ # to create dev databases
-@rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
-@rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
-
-Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
+* Once you've got RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
+* Move to the root of the RapidFTR project directory, and run the following.
+** @bundle install@ # to retrieve gems based on the *Gemfile*
+** @rake gems:install@ # to install runtime gem dependencies
+** @rake couchdb:create@ # to create dev databases
+** @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
+** @rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
+* Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
 
 h2. To run RapidFTR:
 
