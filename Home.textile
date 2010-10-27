@@ -5,11 +5,11 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 [[Contributing to RapidFTR]]
 
-[[Install & Run RapidFTR on OSX]]
+[[Install and run RapidFTR on OSX]]
 
-[[Install & Run RapidFTR on Linux]]
+[[Install and run RapidFTR on Linux]]
 
-[[Install Run RapidFTR on Windows]]
+[[Install and run RapidFTR on Windows]]
 
 "Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
 
