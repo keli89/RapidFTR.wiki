@@ -13,7 +13,7 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 "Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
 
-"Working on the Blackberry client":http://wiki.github.com/jorgej/RapidFTR/working-on-the-blackberry-client
+"Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
 
 [[Testing Strategy]]
 
