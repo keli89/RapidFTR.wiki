@@ -15,6 +15,8 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
 
+[[Setting up SSL]]
+
 [[Testing Strategy]]
 
 [[Architectural overview]]
