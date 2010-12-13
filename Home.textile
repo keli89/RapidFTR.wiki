@@ -2,6 +2,7 @@ RapidFTR is a mobile app and database system that lets aid workers collect and s
 
 Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr 
 
+"All RapidFTR Wiki Pages":https://github.com/jorgej/RapidFTR/wiki/_pages
 
 [[Contributing to RapidFTR]]
 
