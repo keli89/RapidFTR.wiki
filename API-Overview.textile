@@ -4,7 +4,7 @@ h4. Authentication
 
 h4. Children methods
 
-"Show all child records":http://wiki.github.com/jorgej/RapidFTR/api-show-all-children
+"Show all child records":http://wiki.github.com/jorgej/RapidFTR/API:-Show-all-children
 "Show single child record":http://wiki.github.com/jorgej/RapidFTR/api-show-single-child
 "Create child record":http://wiki.github.com/jorgej/RapidFTR/api-create-child-record
 "Update child record":http://wiki.github.com/jorgej/RapidFTR/api-update-child-record
