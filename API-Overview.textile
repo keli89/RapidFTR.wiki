@@ -1,6 +1,6 @@
 h4. Authentication
 
-"Authenticate":http://wiki.github.com/jorgej/RapidFTR/api-authenticate
+"Authenticate":https://github.com/jorgej/RapidFTR/wiki/API:-Authenticate
 
 h4. Children methods
 
