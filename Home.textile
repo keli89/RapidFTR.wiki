@@ -28,3 +28,5 @@ Some of the more Important Wiki Pages:
 "API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
 
 "Build Server":http://ci.rapidftr.com:8111/
+
+[[Deployment Strategy]]
