@@ -32,3 +32,5 @@ Some of the more Important Wiki Pages:
 "Build Server":http://ci.rapidftr.com:8111/
 
 [[Deployment Strategy]]
+
+[[Building the couchdb server]]
