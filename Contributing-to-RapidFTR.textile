@@ -5,7 +5,7 @@ Non-core committers interested in contributing assign themselves an available de
 They should fork the main repo, jorgej/RapidFTR, and push their work
 to their own Github repo. It would be best for them to put this work
 on a well-named feature branch so it's easier for others to find their
-work.
+work. See [[feature branching for RapidFTR]] for a more detailed guide to working on feature branches for RapidfFTR.
 
 Contributions should be covered by Cucumber features and/or Rspec
 examples, as appropriate. They should have the latest master of the
