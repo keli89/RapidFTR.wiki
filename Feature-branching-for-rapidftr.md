@@ -2,6 +2,16 @@ It makes merging a lot easier if your changes are on their own branch. Making a 
 
 The following instructions should enable you to get a fresh copy of jorgej/master, create a dedicated feature branch and put your changes on top of them.
 
+## Before you start
+
+You need to have your own fork of the master repository: [[https://github.com/jorgej/RapidFTR]] and have it cloned locally.
+
+Get the project running locally following the instructions for your OS:
+* [[OSX|Install and run RapidFTR on OSX]]
+* [[Linux|Install and run RapidFTR on Linux]]
+* [[Windows|Install and run RapidFTR on Windows]]
+
+
 Assumptions: You have origin set as your fork, and upstream set to jorgej/rapidftr
 Get the latest from upstream:
 
