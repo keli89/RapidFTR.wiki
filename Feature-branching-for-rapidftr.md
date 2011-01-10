@@ -94,6 +94,10 @@ Now you have to set up your local branch to track the one you just pushed
 
 To do this in one action, you could check out these commands: [[http://git-wt-commit.rubyforge.org/]] which include a git-publish-branch command.
 
-Now 
+Now you have a feature branch ready to do your changes... so go do them changes making sure you push back to github when you are done.
+
+## When you are finished
+
+When you have finished the change you wanted to make and all the specs and features are passing 
 
 When it is time to make a pull request, go to your branch page  on github (e.g. https://github.com/YOURNAME/RapidFTR/tree/YOURBRANCH). Then you can click "Pull Request", fill in any details and submit it. It will create a pull request from the branch rather than master... meaning that you can continue with other work which wont be included in the pull request.
