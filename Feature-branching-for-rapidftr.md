@@ -1,18 +1,26 @@
-It makes merging a lot easier if your changes are on their own branch. Making a pull request from 'master' means that if you do any more changes, they are added to the merge request and it makes integrating your changes a bit more difficult. An ideal situation is if your changes are commited on top of the most recent version of jorgej/rapidftr master.
+It makes merging a lot easier if your changes are on their own branch. Making a pull request from 'master' means that if you do any more changes, they are added to the merge request and it makes integrating your changes a bit more difficult. An ideal situation is if your changes are commited on top of the most recent version of jorgej/rapidftr master. In fact, you should try and make all your changes on dedicated branches and only push to master when you are updating from the central repository.
 
 The following instructions should enable you to get a fresh copy of jorgej/master, create a dedicated feature branch and put your changes on top of them.
 
 ## Before you start
 
-You need to have your own fork of the master repository: [[https://github.com/jorgej/RapidFTR]] and have it cloned locally.
+You need to have your own fork of the central repository: [[https://github.com/jorgej/RapidFTR]] and have it cloned locally.
 
 Get the project running locally following the instructions for your OS:
+
 * [[OSX|Install and run RapidFTR on OSX]]
 * [[Linux|Install and run RapidFTR on Linux]]
 * [[Windows|Install and run RapidFTR on Windows]]
 
+Make sure you have the central repository as a remote:
 
-Assumptions: You have origin set as your fork, and upstream set to jorgej/rapidftr
+```console
+   remote add upstream git://github.com/jorgej/RapidFTR.git
+```
+
+## Before you start working
+### Reset your master branch
+
 Get the latest from upstream:
 
 ```console
@@ -25,7 +33,25 @@ Make sure you have master checked out
     git checkout master
 ```
 
-Now go and reset your head to be the same as upstream. WARNING: this will kill your version of master so make sure you dont need it. If you want to keep a backup do:
+Now you need to get your master to point to the same commit as the central repository. How you do this depends on whether you have made your own changes to your master branch. If you have made no changes to your master branch:
+
+```console
+   git merge upstream/master
+```
+
+If you have made no changes, this should indicate it has fastforwarded your branch forward to the latest central repository commit, something like this:
+
+```console
+   Fast-forward
+     app/helpers/application_helper.rb                  |    5 +++++
+     features/basic_search.feature                      |    9 ++++++++-
+     features/manage_children.feature                   |   17 ++++++++++-------
+     lib/rapidftr_default_db_setup.rb                   |   20 ++++++++++----------
+     etc.
+     10 files changed, 59 insertions(+), 25 deletions(-)
+```
+
+Alternatively you can completely reset your master branch. WARNING: this will kill any non-merged commits on master of master so make sure you dont need it. If you want to keep a backup do:
 
 ```console
    git branch old_master
@@ -37,11 +63,14 @@ Now to reset:
     git reset --hard upstream/master
 ```
 
-And push to your fork (you have to use --force as now you have changed history!)
+*Finally*
+And push to your fork. If you had to use the rest command you will have to use the --force flag. 
 
 ```console
-    git push origin master --force
+    git push origin master
 ```
+
+**Note:** using force means that you are rewriting the commits on your repository. If anyone is watching or has checked out from your branch you might want to let them know you are doing something weird.
 
 Now you have completely up to date master you can create a branch for your fix. Give it a good name...
 
