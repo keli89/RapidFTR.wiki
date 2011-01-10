@@ -24,7 +24,7 @@ Make sure you have the central repository as a remote:
 Get the latest from upstream:
 
 ```console
-   git fetch upstream master -v
+   git fetch upstream
 ```
 
 Make sure you have master checked out
@@ -64,7 +64,7 @@ Now to reset:
 ```
 
 *Finally*
-And push to your fork. If you had to use the rest command you will have to use the --force flag. 
+And push to your fork. If you had to use the resett command you will have to use the --force flag. 
 
 ```console
     git push origin master
@@ -72,28 +72,28 @@ And push to your fork. If you had to use the rest command you will have to use t
 
 **Note:** using force means that you are rewriting the commits on your repository. If anyone is watching or has checked out from your branch you might want to let them know you are doing something weird.
 
-Now you have completely up to date master you can create a branch for your fix. Give it a good name...
+### Create your branch
 
-Creates a branch and checks it out:
+Now you have completely up to date master you can create a branch for your fix. Give it a good name (maybe with the mingle number in it).
 
 ```console
-    git checkout -b BRANCH_NAME_HERE
+    git checkout -b YOUR_BRANCH
 ```
 The first time you push, you need to explicitly give the branch name else it won't push the changes:
 
 ```console
-    git push origin BRANCH_NAME_HERE
+    git push origin YOUR_BRANCH
 ```
 
 Now you have to set up your local branch to track the one you just pushed
 
 ```console
-   git config branch.BRANCH_NAME_HERE.remote origin
-   git config branch.BRANCH_NAME_HERE.merge refs/heads/BRANCH_NAME_HERE
+   git config branch.YOUR_BRANCH.remote origin
+   git config branch.YOUR_BRANCH.merge refs/heads/YOUR_BRANCH
 ```
 
-(I don't know how to do that in a better way - you could use [[this|http://git-wt-commit.rubyforge.org/]] but I haven't tried it)
+To do this in one action, you could check out these commands: [[http://git-wt-commit.rubyforge.org/]] which include a git-publish-branch command.
 
-Now do your changes/feature and push to origin when you need to.
+Now 
 
 When it is time to make a pull request, go to your branch page  on github (e.g. https://github.com/YOURNAME/RapidFTR/tree/YOURBRANCH). Then you can click "Pull Request", fill in any details and submit it. It will create a pull request from the branch rather than master... meaning that you can continue with other work which wont be included in the pull request.
