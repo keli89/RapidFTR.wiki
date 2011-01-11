@@ -98,6 +98,10 @@ Now you have a feature branch ready to do your changes... so go do them changes 
 
 ## When you are finished
 
-When you have finished the change you wanted to make and all the specs and features are passing 
+When you have finished the change you wanted to make and all the specs and features are passing, it's time to make a pull request. This tells all the committers to the central repository that your changes are waiting to be merged.  
 
-When it is time to make a pull request, go to your branch page  on github (e.g. https://github.com/YOURNAME/RapidFTR/tree/YOURBRANCH). Then you can click "Pull Request", fill in any details and submit it. It will create a pull request from the branch rather than master... meaning that you can continue with other work which wont be included in the pull request.
+To make a pull request, go to your branch page  on github (e.g. https://github.com/YOURNAME/RapidFTR/tree/YOUR_BRANCH). Then you can click "Pull Request", fill in any details and submit it. It will create a pull request from the branch rather than master. You should not make any more changes to this branch while there is a pull request out. If you have made a mistake or there is a bug you spot a little bit later, you can close the pull request and reopen a new one later.
+
+## What happens next
+
+One of the committers to the central repository will pick up your changes and pull them into his own copy of RapidFTR. These will be reviewed to see if there are any obvious bugs or stuff missing, rake will be run and then if the committer is happy, he will push the changes into the master branch and voilà your changes have been integrated. We generally get in contact with you/put a note on the pull request if there are any questions or bugs we spot.
