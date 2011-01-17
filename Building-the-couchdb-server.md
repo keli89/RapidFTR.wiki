@@ -11,7 +11,7 @@
 * log off the root accout: exit
 * ssh back with the admin account: ssh admin@the.ip.address
 * now we need to use sudo for most commands, but that's the point
-* install ruby, rubygems and some stuff for chef: sudo apt-get install rubygems1.8 ruby1.8-dev ruby-openssl
+* install ruby, rubygems and some stuff for chef: sudo apt-get install rubygems1.8 ruby1.8-dev libopenssl-ruby
 * upgrade ruby gems, which will take a couple commands:
     * sudo gem install rubygems-update
     * sudo /var/lib/gems/1.8/bin/update_rubygems
