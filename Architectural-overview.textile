@@ -1,5 +1,8 @@
 All information in these pages can be superseded by Scenarios and Code in the actual application. These pages are to give a general understanding of the system, although it would be nice if these pages were kept up to date. If you find that the information here is misleading please notify us by the google group so that we can at very least remove it!
-Technology Stack
+
+!http://github.com/jorgej/RapidFTR/raw/master/doc/rapidftr_physical_architecture.png!
+
+h2. Technology Stack
 
 * CouchDB store
 * Ruby / Rails Front End
