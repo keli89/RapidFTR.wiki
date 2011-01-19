@@ -1,8 +1,7 @@
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
 h3. CouchDB 
-* We recommend "CouchDBX":http://janl.github.com/couchdbx/
-* As of Sept 8 2010 version 1.0 of couchDB is NOT support. Please use 0.11 or lower.
+* We recommend "CouchDBX" now available at Couchio site: http://www.couch.io/get
 
 h3. Git
 * "See GitHub's advice here.":http://help.github.com/mac-git-installation/
@@ -38,7 +37,8 @@ h3. RubyGems
 h2. To run RapidFTR:
 
 From the command line, go to the folder where your GitHub repo is and enter this command:
-@./script/server@
+@rake app:run@
+which will start SolR and the application server
 
 Open CouchDBX
 
