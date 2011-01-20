@@ -2,6 +2,8 @@ All information in these pages can be superseded by Scenarios and Code in the ac
 
 !http://github.com/jorgej/RapidFTR/raw/master/doc/rapidftr_physical_architecture.png!
 
+!http://github.com/jorgej/RapidFTR/raw/master/doc/RapidFTR_logical_architecture.png!
+
 h2. Technology Stack
 
 * CouchDB store
