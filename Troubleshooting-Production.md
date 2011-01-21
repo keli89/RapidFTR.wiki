@@ -1,4 +1,4 @@
-See the [Architectural Overview] to get an understanding of the parts of RapidFTR. This document assumes that your production setup is using our chef repo or is very similar to the setup from the chef repo. (The chef repo stuff is very new, but it's been used in our only production deployment so far.)
+See the [[Architectural Overview]] to get an understanding of the parts of RapidFTR. This document assumes that your production setup is using our chef repo or is very similar to the setup from the chef repo. (The chef repo stuff is very new, but it's been used in our only production deployment so far.)
 
 If no pages are getting served, then see whether Nginx is running.
 
