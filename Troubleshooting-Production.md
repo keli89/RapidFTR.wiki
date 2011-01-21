@@ -30,4 +30,4 @@ If there's some data issue requiring you to **browse the CouchDB data**, you won
 
 `  ssh user@your.rapidftr.server -L 5999:localhost:5984`
 
-After logging in, open your browser to `[http://localhost:5999/_utils](http://localhost:5999/_utils)` and you should see the remote server's Futon.
+After logging in, open your browser to [http://localhost:5999/_utils](http://localhost:5999/_utils) and you should see the remote server's Futon.
