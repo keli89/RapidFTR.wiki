@@ -8,7 +8,10 @@ h3. CouchDB
 
 h3. Git
 * "See GitHub's advice here.":http://help.github.com/win-git-installation/
-* Clone our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Then immediately follow the instructions for [[pulling down the git submodules]].
+* Clone our GitHub Repository: 
+
+@git://github.com/jorgej/RapidFTR.git@
+
 * The Git Bash command line is a fairly pleasant replacement for the Windows command line- it's recommended you do everything else you can in this environment.
 
 h3. Ruby 1.8.7
