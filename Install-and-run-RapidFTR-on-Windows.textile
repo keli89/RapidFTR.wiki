@@ -24,7 +24,7 @@ h3. RubyGems
 ** @gem install cucumber-rails@
 ** @gem install webrat@
 ** @gem install hpricot --platform mswin32@
-** Then use "these ridiculous instructions":http://dlfaquifer.blogspot.com/2007/10/getting-libxml-ruby-working-under.html to get libxml working. 
+** Then use "these ridiculous instructions":http://dlfaquifer.blogspot.com/2007/10/getting-libxml-ruby-working-under.html to get libxml working.  Note that the http://cfis.savagexi.com/files/libxml_so.so file needed by these is missing; not sure how to fix this yet.
 ** @gem install prawn@
 ** @gem install pdf-reader@
 ** @gem install fastercsv@
