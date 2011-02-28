@@ -15,7 +15,7 @@ Get the project running locally following the instructions for your OS:
 Make sure you have the central repository as a remote:
 
 ```console
-   remote add upstream git://github.com/jorgej/RapidFTR.git
+   git remote add upstream git://github.com/jorgej/RapidFTR.git
 ```
 
 ## Before you start working
