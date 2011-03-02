@@ -14,7 +14,9 @@ h4. Apt
 * couchdb (>= 0.10.*)
 * default-jre-headless
 * libxml2
+* libxml2-dev
 * libxslt1
+* libxslt1-dev
 * imagemagick (7:6.5.1.0-1.1ubuntu3)
 
 h4. Gems
