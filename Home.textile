@@ -6,26 +6,25 @@ Prospective and active contributors should join the "RapidFTR Google Group":http
 
 "All RapidFTR Wiki Pages":https://github.com/jorgej/RapidFTR/wiki/_pages -- Click through to here. There's lots more to look at.
 
-Some of the more Important Wiki Pages:
-[[Contributing to RapidFTR]]
+***
+h3. Strategy, Design, and stuff
+* [[Contributing to RapidFTR]]
+* [[Tools being used]]
+* [[Testing Strategy]]
+* [[Architectural overview]]
 
-[[Install and run RapidFTR on OSX]]
-
-[[Install and run RapidFTR on Linux]]
-
-[[Install and run RapidFTR on Windows]]
-
-"Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
-
-"Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
-
-[[Setting up SSL]]
-
-[[Testing Strategy]]
-
-[[Architectural overview]]
-
-[[Tools being used]]
+***
+h3. Development Environment Setup
+* [[Setting up SSL]]
+h4. Server Development
+* [[Install and run RapidFTR on OSX]]
+* [[Install and run RapidFTR on Linux]]
+* [[Install and run RapidFTR on Windows]]
+* "Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
+h4. Blackberry client Development
+* "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
+***
+h3. 
 
 "API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
 
