@@ -12,7 +12,8 @@ h3. Strategy, Design, and stuff
 * [[Tools being used]]
 * [[Testing Strategy]]
 * [[Architectural overview]]
-
+* "API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
+* "Build Server":http://ci.rapidftr.com:8111/
 ***
 h3. Development Environment Setup
 * [[Setting up SSL]]
@@ -24,16 +25,9 @@ h4. Server Development
 h4. Blackberry client Development
 * "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
 ***
-h3. 
-
-"API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
-
-"Build Server":http://ci.rapidftr.com:8111/
-
-[[Deployment Strategy]]
-
-[[Building the couchdb server]]
-
-[[Troubleshooting Production]]
-
-[[Setting up a new Blackberry]] 
+h3. Production Deployment
+* [[Deployment Strategy]]
+* [[Building the couchdb server]]
+* [[Setting up SSL]]
+* [[Troubleshooting Production]]
+* [[Setting up a new Blackberry]] 
