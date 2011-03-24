@@ -14,16 +14,20 @@ h3. Strategy, Design, and stuff
 * [[Architectural overview]]
 * "API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
 * "Build Server":http://ci.rapidftr.com:8111/
+
 ***
 h3. Development Environment Setup
 * [[Setting up SSL]]
+
 h4. Server Development
 * [[Install and run RapidFTR on OSX]]
 * [[Install and run RapidFTR on Linux]]
 * [[Install and run RapidFTR on Windows]]
 * "Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
+
 h4. Blackberry client Development
 * "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
+
 ***
 h3. Production Deployment
 * [[Deployment Strategy]]
