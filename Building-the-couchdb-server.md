@@ -1,3 +1,5 @@
+Note: These notes are old. Please see [[Production Server Setup]]
+
 * Start by choosing "Deploy a linux distribution" on the linode management dashboard
 * options...
     * Distribution: Ubuntu 10.04 LTS
