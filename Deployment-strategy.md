@@ -1,3 +1,5 @@
+Note: This page is old. Please see [[Production Server Setup]]
+
 This serves as a preliminary, editable rough list of necessary deployment steps, which will shortly be turned into story cards in mingle.  While this series of steps is designed with the Uganda release in mind, it will be used as a template for a generic deployment plan. Please feel free to add comments, or make changes.
 
 thanks.
