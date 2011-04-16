@@ -1,3 +1,5 @@
+Note: This manual process is not recommended for a production server. Please see [[Production Server Setup]]
+
 Here are the steps taken to set up SSL on dev.rapidftr.com. Similar steps worked on Hume's Mac laptop, with differences below.
 
 ```sh
@@ -52,6 +54,7 @@ server {
 ```
 
 On Hume's Mac laptop, SSL setup was very easy.
+
 * generated a certificate for `local.rapidftr.com` and put an entry in `/etc/hosts` to point that name at 127.0.0.1.
 * built nginx to a directory in my home so I didn't have to `sudo` except to start it (with port 80 and 443).
 * didn't have to do anything with firewall rules.
