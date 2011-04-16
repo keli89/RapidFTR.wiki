@@ -30,8 +30,6 @@ h4. Blackberry client Development
 
 ***
 h3. Production Deployment
-* [[Deployment Strategy]]
-* [[Building the couchdb server]]
-* [[Setting up SSL]]
+* [[Production Server Setup]]
 * [[Troubleshooting Production]]
 * [[Setting up a new Blackberry]] 
