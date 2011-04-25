@@ -16,6 +16,8 @@ true
 **Parameters:**
 * @child[ last_known_location ]@  Required
 * @child[ photo ]@ Required
+* @child[ created_at ]@ Optional: defaults to the date the record is posted to the blackberry client
+* @child[ posted_from]@ Required: should be set to 'Mobile'
 * Addition optional fields
 
 **Returns:**
