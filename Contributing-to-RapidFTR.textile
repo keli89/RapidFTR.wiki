@@ -11,8 +11,7 @@ main repo, that makes for a nice simple history, but it's not necessary. We do a
 indicating what story or issues they're related to. When a contribution is ready, contributors should email the mailing list to
 have it reviewed by two core committers. They may suggest further changes or merge it into the main repo.
 
-Obviously things can be done in person at a code jam or similar group event, but it would still be best to have the tracking tools (Mingle
-or Github issue tracker) reflect what's in progress so as to avoid two people working on the same thing.
+Obviously things can be done in person at a code jam or similar group event, but it would still be best to have the tracking tools (rapidftr.com/userstories or mingle) reflect what's in progress so as to avoid two people working on the same thing.
 
 h2. Core Contributor commit/code review policy
 
