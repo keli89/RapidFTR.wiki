@@ -1,7 +1,8 @@
 To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
 
 h3. CouchDB 
-* We recommend "CouchDBX" now available at Couchio site: "http://www.couch.io/get":http://www.couch.io/get
+* Install 'Couchbase Single Server' at Couchio site: "http://www.couchbase.com/downloads":http://www.couchbase.com/downloads
+
 
 h3. Git
 * "See GitHub's advice here.":http://help.github.com/mac-git-installation/
