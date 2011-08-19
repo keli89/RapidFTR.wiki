@@ -8,6 +8,9 @@ h3. Git
 * "See GitHub's advice here.":http://help.github.com/mac-git-installation/
 * Clone our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR.
 
+h3. Port
+* Port is a package manager that comes with MacPorts. Get MacPorts version for your operating system at: "https://distfiles.macports.org/MacPorts/":https://distfiles.macports.org/MacPorts/. After the installation run @$ port@ command to make sure that MacPorts was installed successfully. 
+
 h3. [Optional] A newer version of libxml2.
 * Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX. Macports is a quick way to get a newer version (@sudo port install libxml2@). _Consider running (@sudo port selfupdate@) first to ensure you get the latest version available._
 
