@@ -28,6 +28,11 @@ h4. Server Development
 h4. Blackberry client Development
 * "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
 
+h4. Android client Development
+
+* "Android Automated Testing":https://github.com/jorgej/RapidFTR---Android-Edition/wiki 
+
+
 ***
 h3. Production Deployment
 * [[Production Server Setup]]
