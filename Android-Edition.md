@@ -1,6 +1,5 @@
+Testing Tools
 
-h2. Testing Tools
-
-* "NativeDriver"
-* "JUnit"
-* "Android Emulator"
+* NativeDriver
+* JUnit
+* Android Emulator
