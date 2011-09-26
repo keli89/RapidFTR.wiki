@@ -30,7 +30,7 @@ h4. Blackberry client Development
 
 h4. Android client Development
 
-* "Android Automated Testing":https://github.com/jorgej/RapidFTR---Android-Edition/wiki 
+* "Android Automated Testing":https://github.com/jorgej/RapidFTR/wiki/Android-Edition 
 
 
 ***
