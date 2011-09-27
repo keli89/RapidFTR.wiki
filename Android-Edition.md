@@ -3,6 +3,7 @@
 * NativeDriver - http://code.google.com/p/nativedriver/
 * JUnit - http://www.junit.org/
 * Android Emulator - Download - http://developer.android.com/sdk/index.html
+* Intellij IDE - Suggested - http://www.jetbrains.com/idea/download/ _The free Community Edition should meet your needs_
 
 ## Download and Installing NativeDriver
 
