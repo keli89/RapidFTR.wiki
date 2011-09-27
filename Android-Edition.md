@@ -5,6 +5,15 @@
 * Android Emulator - Download - http://developer.android.com/sdk/index.html
 * Intellij IDE - Suggested - http://www.jetbrains.com/idea/download/ _The free Community Edition should meet your needs_
 
+## General Setup information
+
+1.   Using the command line, setup a new project folder
+1.   Down and install NativeDriver, JUnit, the GIT project into the folder.
+
+## Download and Install the Android Project for GitHub
+
+
+
 ## Download and Installing NativeDriver
 
 http://code.google.com/p/nativedriver/wiki/GettingStartedAndroid
