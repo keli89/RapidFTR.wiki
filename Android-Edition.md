@@ -8,7 +8,8 @@
 ## General Setup information
 
 1.   Using the command line, setup a new project folder
-1.   Down and install NativeDriver, JUnit, the GIT project into the folder.
+1.   Download and install NativeDriver, JUnit and the GIT project into the folder.
+
 
 ## Download and Install the Android Project for GitHub
 
