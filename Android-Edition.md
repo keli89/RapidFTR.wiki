@@ -20,4 +20,11 @@ Prepare the Android device to receive NativeDriver requests
 
  * _Command:_  adb shell am instrument com.rapidftr/com.google.android.testing.nativedriver.server.ServerInstrumentation
 
+## Notes
+
+* There is currently a problem with trying to automate any Android version less than 2.2.
+
+
+
+
 
