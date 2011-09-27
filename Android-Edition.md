@@ -12,7 +12,7 @@
 
 ## Download and Install the Android Project for GitHub
 
-
+* _[Commandline]:_ git clone git@github.com:jorgej/RapidFTR---Android.git
 
 ## Download and Installing NativeDriver
 
@@ -24,11 +24,11 @@ Prepare the Android device to receive NativeDriver requests
 
 1. Enable port forwarding to bind the device port to a port on your PC. This allows the NativeDriver client to communicate with the device through a normal TCP connection.
 
- * _Command:_  adb forward tcp:54129 tcp:54129
+ * _[Commandline]:_  adb forward tcp:54129 tcp:54129
 
 2. This restarts the app with instrumentation enabled. The NativeDriver ServerInstrumentation class listens for requests to drive the app on a device port in a JSON Wire Protocol, which is almost identical to that protocol used by Selenium WebDriver.
 
- * _Command:_  adb shell am instrument com.rapidftr/com.google.android.testing.nativedriver.server.ServerInstrumentation
+ * _[Commandline]:_  adb shell am instrument com.rapidftr/com.google.android.testing.nativedriver.server.ServerInstrumentation
 
 ## Notes
 
