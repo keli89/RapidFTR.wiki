@@ -15,7 +15,7 @@
 
 * _[Commandline]:_ git clone git@github.com:jorgej/RapidFTR---Android.git
 
-## Download and Installing NativeDriver
+## Download and Install NativeDriver
 
 http://code.google.com/p/nativedriver/wiki/GettingStartedAndroid
 
