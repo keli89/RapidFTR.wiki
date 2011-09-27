@@ -10,6 +10,14 @@ http://code.google.com/p/nativedriver/wiki/GettingStartedAndroid
 
 ## Starting the Android Tests
 
-adb forward tcp:54129 tcp:54129
+Prepare the Android device to receive NativeDriver requests
 
-adb shell am instrument com.rapidftr/com.google.android.testing.nativedriver.server.ServerInstrumentation
+1. Enable port forwarding to bind the device port to a port on your PC. This allows the NativeDriver client to communicate with the device through a normal TCP connection.
+
+ * _Command:_  adb forward tcp:54129 tcp:54129
+
+2. This restarts the app with instrumentation enabled. The NativeDriver ServerInstrumentation class listens for requests to drive the app on a device port in a JSON Wire Protocol, which is almost identical to that protocol used by Selenium WebDriver.
+
+ * _Command:_  adb shell am instrument com.rapidftr/com.google.android.testing.nativedriver.server.ServerInstrumentation
+
+
