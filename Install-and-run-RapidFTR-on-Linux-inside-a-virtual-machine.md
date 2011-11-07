@@ -1,6 +1,10 @@
-### 1 - Install VirtualBox: http://jmmwrite.files.wordpress.com/2008/11/virtual_box_install.pdf
+## 1 - Install VirtualBox
 
-## 2 - Install the development environment as described at https://github.com/jorgej/RapidFTR/wiki/Install-and-run-RapidFTR-on-Linux
+Step by step guide at http://jmmwrite.files.wordpress.com/2008/11/virtual_box_install.pdf
+
+## 2 - Install the development environment
+
+Step by step guide at https://github.com/jorgej/RapidFTR/wiki/Install-and-run-RapidFTR-on-Linux
 
 ### 2.1 Commands used to install the environment in a Ubuntu
 
@@ -15,9 +19,7 @@ sudo apt-get install couchdb
 
 <pre>
 sudo apt-get install curl
-</pre>
-bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer )
-<pre>
+bash  &lt;  &lt;(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer )
 apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion
 sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion
 </pre>
