@@ -23,20 +23,27 @@ bash  &lt;  &lt;(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscrip
 apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion
 sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion
 </pre>
-**Add rvm to classpath
+
+**Add rvm to classpath**
+
 <pre>
 first option: echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bash_profile
 second option: export PATH=$PATH:~/.rvm/bin/
 </pre>
-**Ruby setup
+
+**Ruby setup**
+
 <pre>
 rvm install 1.8.7
 rvm use 1.8.7 --default
 </pre>
-**Clone the RapidFTR project on https://github.com/jorgej/RapidFTR
 
-**Run the intall and run the application###
-<pre>cd RapidFTR/
+**Clone the RapidFTR project on https://github.com/jorgej/RapidFTR**
+
+**Run the intall and run the application**
+
+<pre>
+cd RapidFTR/
 bundle install
 bundle exec rake gems:install
 bundle exec rake couchdb:create
