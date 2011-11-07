@@ -4,6 +4,7 @@
 
 
 3 - Port forward
+
    To be able to access the application running in the host maching a port forwarding is needed.
 
 3.1 - In VirtualBox windows: Settings > Network > Port Forwarding > Add button
