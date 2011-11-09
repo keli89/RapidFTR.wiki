@@ -54,8 +54,38 @@ bundle exec rake app:run
 
 ## 3 - Port forward
 
-   To be able to access the application running in the host maching a port forwarding is needed.
+   To be able to access the application running in the host machine a port forwarding is needed.
 
 ### 3.1 - In VirtualBox windows: Settings > Network > Port Forwarding > Add button
 
 ### 3.2 - Set up the new rule to forward you guest machine IP in port 3000 to the guest IP in the port 3000
+
+## 4 - RapidFTR/OKD Bridge
+
+   I order to work on a RapidFTR/ODK bridge is is needed to have a ODK collect installed in some Android device or in a AVD.
+
+### 4.1 Android SKD instalation
+
+Step by step at http://developer.android.com/sdk/installing.html
+ 
+The only important note is for Ubuntu users using a 64 bits distribution. It's needed the ia32-libs package using apt-get
+<pre>
+apt-get install ia32-libs
+</pre>
+
+### 4.2 Starting a AVD
+
+Run the Android SDK Manager
+<pre>
+cd android-sdk-linux/tools
+sh sudo android
+</pre>
+
+Install the Android 2.1 (API7) SDK Platfor and Google APIs by Google Inc.
+
+- Select Tools > Manage AVDs > New
+Configure it as:
+target: Google APIs (Google Inc.) - API Level 7
+SD Card size: 100 mb
+
+   
