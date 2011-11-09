@@ -84,8 +84,11 @@ sh sudo android
 Install the Android 2.1 (API7) SDK Platfor and Google APIs by Google Inc.
 
 - Select Tools > Manage AVDs > New
+
 Configure it as:
+
 target: Google APIs (Google Inc.) - API Level 7
+
 SD Card size: 100 mb
 
    
