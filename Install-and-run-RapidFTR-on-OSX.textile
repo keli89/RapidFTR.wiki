@@ -22,7 +22,10 @@ h3. Ruby 1.8.7
 
 h3. [Optional] Install rvm and create and use a gemset
 * Follow RVM's "install instructions":http://rvm.beginrescueend.com/rvm/install/.
-* Install ruby 1.8.7 (@rvm install 1.8.7@) and switch the current shell to use this version (@rvm use 1.8.7@).
+* Do one of the following:
+** For Mac OS X 10.6.x and 10.7.x with Xcode 4.2 installed, to install ruby 1.8.7 you will need to (@sudo port install apple-gcc42@) and (@CC=/opt/local/bin/gcc-apple-4.2 rvm install 1.8.7@). This gets around an incompatibility.
+** Otherwise, install ruby 1.8.7 (@rvm install 1.8.7@).
+* Switch the current shell to use this version (@rvm use 1.8.7@).
 * Create a gemset for RapidFTR (@rvm gemset create rapid_ftr@) and switch to use it (@rvm gemset use rapid_ftr@).
 * If you now run (@rvm info@), it should show your GEM_HOME with rapid_ftr at the end, for example (GEM_HOME:     "/Users/name/.rvm/gems/ruby-1.8.7-p330@rapid_ftr")
 * Running (@gem list@) should show no, or very few gems. I have only rake.
@@ -34,7 +37,7 @@ h3. RubyGems
 ** @rake gems:install@ # to install runtime gem dependencies. 
    NOTE: you might get an error: "You have already activated rake 0.x.x, but your Gemfile requires rake 0.8.7. Consider using bundle exec". 
 In that case just prefix rake commands with 'bundle exec', eg.: @bundle exec rake gems:install@
-** @rake couchdb:create@ # to create dev databases
+** @rake couchdb:create@ # to create dev databases (fire up the couchdb application first)
 ** @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
 ** @rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
 * Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
