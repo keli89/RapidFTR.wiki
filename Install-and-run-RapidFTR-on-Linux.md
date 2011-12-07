@@ -36,6 +36,3 @@ Connection refused - connect(2)
 
 this probably results from a failure in starting sunspot, which likely is a result of a lack of the Java runtime environment. Install this and the problem will likely go away.
 
-
-[[Install & Run on RPM-based Linux Distributions]]
-[[Install & Run on Debian-based Linux Distributions]]
