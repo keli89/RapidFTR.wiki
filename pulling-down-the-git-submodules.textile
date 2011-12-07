@@ -1,8 +1,0 @@
-The RapidFTR repository includes some git submodules. The first time you pull down the repository you will need to do a couple of simple extra steps to ensure the submodules are also setup. From the root of the RapidFTR repository run the following commands:
-
-<pre>
-git submodule init
-git submodule update
-</pre>
-
-That's it. You're done!
