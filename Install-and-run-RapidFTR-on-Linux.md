@@ -2,13 +2,10 @@ To get RapidFTR running on your machine while it's in a dev environment, you'll 
 
 CouchDB 
 Ruby 1.8.6 / 1.8.7
-Gems
-Rails 2.3.5
-JSON
-RSpec
-Cucumber
+Rubygems
 ImageMagick
 Java
+Git
 
 You'll also need to 'pull' the code from our GitHub Repository: "http://github.com/jorgej/RapidFTR":http://github.com/jorgej/RapidFTR. Also make sure you've followed the instructions for [[pulling down the git submodules]].
 
@@ -25,6 +22,8 @@ You'll also need to 'pull' the code from our GitHub Repository: "http://github.c
 
 Troubleshooting
 
+You may get an error (likely on Ubuntu 11.x) when bundler tries to build native extensions in gherkin. To get around this, you can temporarily repoint your /usr/bin/gcc symlink from gcc-4.6 to gcc-4.5.
+
 You may run into issues with zlib, openssl, or readline during setup/first run. To resolve this, you may need to install these packages with rvm, remove ruby through rvm, and then re-install ruby through rvm with these command line options: --with-zlib-dir=$rvm_path/usr --with-openssl-dir=$HOME/.rvm/usr --with-readline-dir=$rvm_path/usr
 
 You should also ensure that you are running rubygems version 1.4.2 (1.6.2 may be the default). Do this by running rvm rubygems 1.4.2
@@ -37,7 +36,6 @@ Connection refused - connect(2)
 
 this probably results from a failure in starting sunspot, which likely is a result of a lack of the Java runtime environment. Install this and the problem will likely go away.
 
-For more details, read the official "CouchDB Read Me":http://svn.apache.org/viewvc/couchdb/trunk/README?view=markup 
 
 [[Install & Run on RPM-based Linux Distributions]]
 [[Install & Run on Debian-based Linux Distributions]]
