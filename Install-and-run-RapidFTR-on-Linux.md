@@ -11,12 +11,11 @@ You'll also need to clone the main GitHub Repository (or if you plan to collabor
 
 * Once you've got the code and RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
 * Move to the root of the RapidFTR project directory, and run the following.
-** @bundle install@ # to retrieve gems based on the *Gemfile*
-** @bundle exec rake gems:install@ # to install runtime gem dependencies
-** @bundle exec rake couchdb:create@ # to create dev databases
-** @bundle exec rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
-** @bundle exec rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
-* Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
+ * `bundle install` to retrieve gems based on the *Gemfile*
+ * `bundle exec rake couchdb:create` to create dev databases
+ * `bundle exec rake couchdb:create RAILS_ENV=cucumber` to create cucumber databases
+ * `bundle exec rake db:seed` to create a default admin user, rapidftr/rapidftr, in the dev environment
+* Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the `rake couchdb:create` command.
 
 ***
 
