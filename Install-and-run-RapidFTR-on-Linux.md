@@ -7,7 +7,7 @@ ImageMagick
 Java
 Git
 
-You'll also need to 'pull' the code from our GitHub Repository: http://github.com/jorgej/RapidFTR. Also make sure you've followed the instructions for [[pulling down the git submodules]].
+You'll also need to clone the main GitHub Repository (or if you plan to collaborate, fork the repo and then clone your fork): http://github.com/jorgej/RapidFTR.
 
 * Once you've got the code and RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
 * Move to the root of the RapidFTR project directory, and run the following.
