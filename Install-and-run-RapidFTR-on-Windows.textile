@@ -15,7 +15,7 @@ h3. Git
 * The Git Bash command line is a fairly pleasant replacement for the Windows command line- it's recommended you do everything else you can in this environment.
 
 h3. Ruby 1.8.7
-* Try "RubyInstaller":http://rubyinstaller.org/download.html. Make sure you check the "add Ruby to path..." checkbox
+* Try "RubyInstaller":http://rubyinstaller.org/downloads/. Make sure you check the "add Ruby to path..." checkbox
 * You'll also need to install the "DevKit":http://wiki.github.com/oneclick/rubyinstaller/development-kit if you want hpricot to install
 
 h3. RubyGems
