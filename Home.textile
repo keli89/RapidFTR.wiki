@@ -20,6 +20,7 @@ h3. Development Environment Setup
 * [[Setting up SSL]]
 
 h4. Server Development
+* [[Using a VM for development]] (any OS, fastest to get started)
 * [[Install and run RapidFTR on OSX]]
 * [[Install and run RapidFTR on Linux]]
 * [[Install and run RapidFTR on Windows]]
