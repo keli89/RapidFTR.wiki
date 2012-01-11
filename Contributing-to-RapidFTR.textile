@@ -4,13 +4,13 @@ Non-core committers interested in contributing assign themselves an available de
 
 They should fork the main repo, jorgej/RapidFTR, and push their work to their own Github repo. It would be best for them to put this work on a well-named feature branch so it's easier for others to find their work. See [[feature branching for RapidFTR]] for a more detailed guide to working on feature branches for RapidfFTR.
 
-Contributions should be covered by Cucumber features and/or Rspec examples, as appropriate. They should have the latest master of the main repo merged in. If contributors want to squash their local commits before pushing to Github and/or rebase on the latest from the main repo, that makes for a nice simple history, but it's not necessary. We do ask that all commits have clear messages, ideally indicating what story or issues they're related to. When a contribution is ready, contributors should email the mailing list to have it reviewed by two core committers. They may suggest further changes or merge it into the main repo.
+Contributions should be covered by Cucumber features and/or Rspec examples, as appropriate. They should have the latest master of the main repo merged in. If contributors want to squash their local commits before pushing to Github and/or rebase on the latest from the main repo, that makes for a nice simple history, but it's not necessary. We do ask that all commits have clear messages, ideally indicating what story or issues they're related to. When a contribution is ready, contributors should issue a Pull Request on GitHub (and maybe send a message to the mailing list) to have it reviewed by core committers. They may suggest further changes or merge it into the main repo.
 
-Obviously things can be done in person at a code jam or similar group event, but it would still be best to have the tracking tools (rapidftr.com/userstories or mingle) reflect what's in progress so as to avoid two people working on the same thing.
+Obviously things can be done in person at a code jam or similar group event, but it would still be best to have the tracking tools (rapidftr.com/userstories and Mingle) reflect what's in progress so as to avoid two people working on the same thing.
 
 h2. Core Contributor commit/code review policy
 
-New functionality from a core contributor (someone with commit rights to the main repo) should be pushed to the main repo in a feature branch. To get the new functionality into the master branch a second core contributor needs to review the changes and then merge them into master. The author of the changes shouldn't be the one merging them into trunk, this should be done by a code reviewer. This isn't a hard-and-fast rule, and we can break it if we want. The intent is to encourage code review of changes before they land on master, or the explicit recognition that a change doesn't warrant review. If the implementation was done by a pair then getting an additional code review isn't required, and either of the pair can merge from the feature branch to master.
+New functionality from a core contributor (someone with commit rights to the main repo) should be pushed to the main repo in a feature branch. To get the new functionality into the master branch a second core contributor should review the changes and then merge them into master. The author of the changes shouldn't be the one merging them into trunk, this should be done by a code reviewer. This isn't a hard-and-fast rule, and we can break it if we want. The intent is to encourage code review of changes before they land on master, or the explicit recognition that a change doesn't warrant review. If the implementation was done by a pair, then getting an additional code review isn't required, and either of the pair can merge from the feature branch to master.
 
 
 h2. General git contribution guidance
@@ -21,7 +21,7 @@ Here's a proposed set of "Rules of the Road" for contributing to RapidFTR:
 
 * Make your proposed change on a fork of the canonical jorgej/RapidFTR repo, which can be found here: http://github.com/jorgej/RapidFTR
 
-* It's easiest to make your change on a task branch within your repo, and keep the master branch of your repo in sync with the upstream repo. Check out the "Pulling in upstream changes" section of the github help page about forking: http://help.github.com/forking/
+* It's easiest to make your change on a feature branch within your repo, and keep the master branch of your repo in sync with the upstream repo. Check out the "Pulling in upstream changes" section of the github help page about forking: http://help.github.com/forking/
 
 * Use github's pull request mechanism to submit the changes on your task branch for inclusion in the main project.
 
