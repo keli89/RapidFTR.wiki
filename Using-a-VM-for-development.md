@@ -17,12 +17,9 @@ Here are the instructions to get up and running.
 * `cd /vagrant/RapidFTR`
 * `bundle install`
 * `gem uninstall rake -v 0.9.2`
-* `rake couchdb:create db:seed app:run`
+* `rake couchdb:create db:seed app:run` to start your dev server on port 3000. This can be access from your host machine (i.e. via your normal browser) on http://localhost:3000/ because port 3000 is forwarded from the host machine to the guest machine.
+* Shut down the server with Ctrl-C or open a new terminal window, go to your working directory, and use `vagrant ssh` to open a new connection.
+* Run `rake` from /vagrant/RapidFTR to see the test suite run and (hopefully) pass. You'll do this again whenever you think you've finished some work to be sure the test suite is passing.
 
-Now your dev server is up and running on port 3000.
-
-The VM has ports 3000 and 5984 forwarded, so these useful URLs will
-both work from the host machine:
-http://localhost:3000/
-http://localhost:5984/_utils/
+The VM also has port 5984 forwarded, so this URL will work from the host machine to give you access to Futon, the CouchDB UI: http://localhost:5984/_utils/
 
