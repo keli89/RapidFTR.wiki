@@ -4,6 +4,8 @@ The development VM was created using [Vagrant](http://vagrantup.com/), which use
 
 Here are the instructions to get up and running.
 
+*NOTE* -- for now you need to install Vagrant 0.8.x -- Vagrant 0.9.x makes breaking changes, and we haven't had a chance to update the image yet.
+
 * [Set up Vagrant using these instructions](http://vagrantup.com/docs/getting-started/), stopping before running any command starting with `vagrant` (in the section "Your First Vagrant Virtual Environment") so that you have VirtualBox, Ruby, and Vagrant installed.
 * From an empty directory (where you want to do your dev work) run
   `vagrant init rapidftr_20110926 https://s3.amazonaws.com/RapidFTR-dist/rails_developer_20110926.box`
