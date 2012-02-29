@@ -18,7 +18,7 @@ Here are the instructions to get up and running.
 * `vagrant ssh` to log into the VM
 * `cd /vagrant/RapidFTR`
 * `bundle install`
-* `gem uninstall rake -v 0.9.2`
+* `sudo gem uninstall rake -v 0.9.2`
 * `rake couchdb:create db:seed app:run` to start your dev server on port 3000. This can be access from your host machine (i.e. via your normal browser) on http://localhost:3000/ because port 3000 is forwarded from the host machine to the guest machine.
 * Shut down the server with Ctrl-C or open a new terminal window, go to your working directory, and use `vagrant ssh` to open a new connection.
 * Run `rake` from /vagrant/RapidFTR to see the test suite run and (hopefully) pass. You'll do this again whenever you think you've finished some work to be sure the test suite is passing.
