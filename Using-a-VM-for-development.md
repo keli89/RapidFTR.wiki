@@ -30,4 +30,4 @@ If you want to trash the VM completely (and recover disk space), use `vagrant de
 
 ### I don't have Git on my host machine, and I don't want to install it
 
-Ok, then download the Vagrantfile from the root of the repo, put it in an empty directory where you want to do your work, and proceed with the instructions. Once you're ssh'd into the VM, use git from within the VM to clone the repo. You'll want to generate an ssh keypair on the VM and attach the public key to your Github account. _Do you need an ssh keypair before cloning a public repo?_
+Ok, then download the Vagrantfile from the root of the repo, put it in an empty directory where you want to do your work, and proceed with the instructions. Once you're ssh'd into the VM, use git from within the VM to clone the repo. You'll want to [generate an ssh keypair](http://help.github.com/linux-set-up-git/#_set_up_ssh_keys) on the VM and attach the public key to your Github account. _Do you need an ssh keypair before cloning a public repo?_
