@@ -5,6 +5,9 @@ h3. CouchDB
 NOTE: version 1.1.2 won&#39;t work. Please use version 1.1.1
 Update (2011/11/21) 1.1.1 is no longer available. We used Community Edition of 1.2 and everything works fine OS X Lion
 
+Follow instruction here: http://wiki.apache.org/couchdb/Installing_on_OSX#Let.27s_get_brewing.21
+* If you install couchDB by Homebrew, it may hang on the final make, CTRL+C and run brew install -v couchdb 
+
 h3. Git
 * &quot;See GitHub&#39;s advice here.&quot;:http://help.github.com/mac-git-installation/
 * Clone our GitHub Repository: &quot;http://github.com/jorgej/RapidFTR&quot;:http://github.com/jorgej/RapidFTR.
