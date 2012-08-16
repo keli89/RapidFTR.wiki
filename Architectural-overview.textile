@@ -30,7 +30,7 @@ h2. Child Record
 
 RapidFTR's primary purpose is to collect information on children, in the system these are instances of the Child Model object. RFTR aims to be very flexible in the information we gather to ensure RFTR can be taken up by any NGO doing FTR work. This has driven the decision to use CouchDB as the backend and so has meant that the Child object has to be equally flexible.
 
-As such the Child object is essentially a hash of the data we gather about a Child. On top of this goes any logic we must apply to that data. This includes this like validating the bare minimum of information we must gather on a child.
+As such the Child object is essentially a hash of the data we gather about a Child. On top of this goes any logic we must apply to that data. This includes things like validating the bare minimum of information we must gather on a child.
 
 For more information on this and other entities see their own pages here [[Key entities]] or better yet their code!
 
