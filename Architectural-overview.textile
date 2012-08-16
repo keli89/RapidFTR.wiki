@@ -36,6 +36,6 @@ For more information on this and other entities see their own pages here [[Key e
 
 h2. Templates
 
-In order to effectively gather information there does have to be some agreed structure to the child records. The system primary use for this information is to layout forms in the case of the website. Clients can also access this information for hints on how to render data gathering forms. The basic interaction of this information with the API looks something like this:
+In order to effectively gather information there does have to be some agreed structure to the child records. The system's primary use for this information is to layout forms in the case of the website. Clients can also access this information for hints on how to render data gathering forms. The basic interaction of this information with the API looks something like this:
 
 !http://github.com/jorgej/RapidFTR/raw/master/doc/rapidftr_interaction.png!
