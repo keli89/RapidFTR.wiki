@@ -7,7 +7,7 @@ Here are the instructions to get up and running.
 * [Set up Vagrant using these instructions](http://vagrantup.com/v1/docs/getting-started/index.html), stopping before running any command starting with `vagrant` (in the section "Your First Vagrant Virtual Environment") so that you have VirtualBox and Vagrant installed.
 * Clone the RapidFTR repository. (This assumes you have git on your host machine. If you don't and don't want to install it, see below.)
  `git clone git://github.com/jorgej/RapidFTR.git`
- or for read-write access to your own fork
+ or for read-write access to your own fork, [fork](https://help.github.com/articles/fork-a-repo) the [RapidFTR repository](https://github.com/jorgej/RapidFTR) and then
  `git clone git@github.com:duelinmarkers/RapidFTR.git`
  substituting your own git username after the colon.
 * From the root of the RapidFTR clone, run `vagrant up` to download and boot the VM.
