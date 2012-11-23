@@ -7,7 +7,7 @@ ImageMagick
 Java
 Git
 
-You'll also need to clone the main GitHub Repository (or if you plan to collaborate, fork the repo and then clone your fork): http://github.com/jorgej/RapidFTR.
+You'll also need to clone the main GitHub Repository (or if you plan to collaborate, fork the repo and then clone your fork): http://github.com/rapidftr/RapidFTR.
 
 * Once you've got the code and RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
 * Move to the root of the RapidFTR project directory, and run the following.
@@ -34,4 +34,3 @@ rake aborted!
 Connection refused - connect(2)
 
 this probably results from a failure in starting sunspot, which likely is a result of a lack of the Java runtime environment. Install this and the problem will likely go away.
-
