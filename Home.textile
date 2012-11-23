@@ -4,7 +4,7 @@ Go To "bit.ly/ftrbundle":http://bit.ly/ftrbundle for a full list of developer re
 
 Prospective and active contributors should join the "RapidFTR Google Group":http://groups.google.com/group/rapidftr 
 
-"All RapidFTR Wiki Pages":https://github.com/jorgej/RapidFTR/wiki/_pages -- Click through to here. There's lots more to look at.
+"All RapidFTR Wiki Pages":https://github.com/rapidftr/RapidFTR/wiki/_pages -- Click through to here. There's lots more to look at.
 
 ***
 h3. Strategy, Design, and stuff
@@ -12,7 +12,7 @@ h3. Strategy, Design, and stuff
 * [[Tools being used]]
 * [[Testing Strategy]]
 * [[Architectural overview]]
-* "API Overview":http://wiki.github.com/jorgej/RapidFTR/api-overview
+* "API Overview":http://wiki.github.com/rapidftr/RapidFTR/api-overview
 * "Build Server":http://ci.rapidftr.com:8111/
 
 ***
@@ -24,14 +24,14 @@ h4. Server Development
 * [[Install and run RapidFTR on OSX]]
 * [[Install and run RapidFTR on Linux]]
 * [[Install and run RapidFTR on Windows]]
-* "Seeding CouchDB":http://wiki.github.com/jorgej/RapidFTR/initializing-couchdb
+* "Seeding CouchDB":http://wiki.github.com/rapidftr/RapidFTR/initializing-couchdb
 
 h4. Blackberry client Development
-* "Working on the Blackberry client":https://github.com/jorgej/RapidFTR---BlackBerry-Edition/wiki
+* "Working on the Blackberry client":https://github.com/rapidftr/RapidFTR---BlackBerry-Edition/wiki
 
 h4. Android client Development
 
-* "Android Automated Testing":https://github.com/jorgej/RapidFTR/wiki/Android-Edition 
+* "Android Automated Testing":https://github.com/rapidftr/RapidFTR/wiki/Android-Edition 
 
 
 ***
