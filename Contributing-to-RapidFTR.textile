@@ -1,6 +1,6 @@
 h2. How to contribute
 
-Non-core committers interested in contributing assign themselves an available defect or story at http://rapidftr.com/userstories, and announce what they're working on to the RapidFTR Google Group.  Also, everyone is free to browse the full set of stories and defects for RapidFTR on "our Mingle instance":https://minglehosting.thoughtworks.com/sip/projects/rapidftr (Guest username/password: rapidftr/rapidftr)
+Non-core committers interested in contributing assign themselves an available defect or story at http://rapidftr.com/userstories, and announce what they're working on to the RapidFTR Google Group.  Also, everyone is free to browse the full set of stories and defects for RapidFTR on "our Mingle instance":https://minglehosting.thoughtworks.com/rapidftr/projects/rapidftr (Guest username/password: rapidftr/rapidftr)
 
 They should fork the main repo, jorgej/RapidFTR, and push their work to their own Github repo. It would be best for them to put this work on a well-named feature branch so it's easier for others to find their work. See [[feature branching for RapidFTR]] for a more detailed guide to working on feature branches for RapidfFTR.
 
