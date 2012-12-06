@@ -13,7 +13,7 @@
 
 ## Download and Install the Android Project for GitHub
 
-* _[Commandline]:_ git clone git@github.com:jorgej/RapidFTR---Android.git
+* _[Commandline]:_ git clone git@github.com:rapidftr/RapidFTR---Android.git
 
 ## Download and Install NativeDriver
 
