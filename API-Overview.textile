@@ -1,14 +1,14 @@
 h4. Authentication
 
-"Authenticate":https://github.com/jorgej/RapidFTR/wiki/API:-Authenticate
+"Authenticate":https://github.com/rapidftr/RapidFTR/wiki/API:-Authenticate
 
 h4. Children methods
 
-"Show all child records":http://wiki.github.com/jorgej/RapidFTR/API:-Show-all-children
-"Show single child record":http://github.com/jorgej/RapidFTR/wiki/API:-Show-single-child
-"Create child record":http://github.com/jorgej/RapidFTR/wiki/API:-Create-child-record
-"Update child record":http://github.com/jorgej/RapidFTR/wiki/API:-Update-child-record
-"Delete child record":http://wiki.github.com/jorgej/RapidFTR/delete-child-record
+"Show all child records":http://wiki.github.com/rapidftr/RapidFTR/API:-Show-all-children
+"Show single child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Show-single-child
+"Create child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Create-child-record
+"Update child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Update-child-record
+"Delete child record":http://wiki.github.com/rapidftr/RapidFTR/delete-child-record
 
 h4. Search methods
 
@@ -16,4 +16,4 @@ Search
 
 h4. API Javascript Test
 
-"How to run JSpec tests":http://wiki.github.com/jorgej/RapidFTR/how-to-run-jspec-tests
+"How to run JSpec tests":http://wiki.github.com/rapidftr/RapidFTR/how-to-run-jspec-tests
