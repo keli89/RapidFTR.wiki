@@ -59,3 +59,14 @@ h3. Sample Story along with acceptance tests:
 *** Given that I am on the edit user record page,
 *** Then all the validations of the fields should still hold true
 
+h3. Unit & Functional Test Guidelines for Developers
+
+<b>For developers submitting pull requests for review, please do keep in mind the following:</b> 
+
+1. For Web(RoR) submissions, one must write good unit tests (in rspec) and appropriate functional test (in cucumber/capybara). 
+
+2. For Android submissions, Robolectric tests for unit test coverage must be written. RapidFTR uses Robotium (http://code.google.com/p/robotium/) for integration tests -- and hence appropriate coverage must also be present in robotium tests.
+
+We would like to have unit test that cover all the scenarios (positive & negative) and functional tests for the happy path scenario.
+
+Please do see some of the older commits done by other developers for better understanding, or send an email for clarifications to the RapidFTR mailing list.
