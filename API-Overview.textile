@@ -9,6 +9,15 @@ h4. Children methods
 "Create child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Create-child-record
 "Update child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Update-child-record
 "Delete child record":http://wiki.github.com/rapidftr/RapidFTR/delete-child-record
+"Bulk Create children"
+"Bulk Update children"
+
+h4. Permissions
+
+Fetch all users
+Fetch all roles
+Fetch all permissions
+
 
 h4. Search methods
 
