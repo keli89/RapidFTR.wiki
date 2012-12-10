@@ -13,6 +13,10 @@ Bulk Create children
 Bulk Update children
 Set a photo as primary when creating or updating a child
 
+h5. Form Sections
+
+"Fetch Form Sections":http://wiki.github.com/rapidftr/RapidFTR/API:-Fetch-form-sections
+
 h4. Permissions
 
 Fetch all users
@@ -44,10 +48,6 @@ h4. Search methods
 
 Basic search by name or unique id
 Advanced search at field level
-
-h5. Form Sections
-
-"Fetch Form Sections":http://wiki.github.com/rapidftr/RapidFTR/API:-Fetch-form-sections
 
 h4. API Javascript Test
 
