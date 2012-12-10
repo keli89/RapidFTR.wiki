@@ -46,5 +46,5 @@ none
 All form sections in json format
 
 **Example:** http://localhost:3000/published_form_sections?last_updated_at="2012-10-31:09:37:00"
-`returns a 200 OK if the details on the client are same as on the server. 
-This helps us not to download the content once again from the server. `
+```returns a 200 OK if the details on the client are same as on the server. 
+This helps us not to download the content once again from the server. ```
