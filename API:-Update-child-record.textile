@@ -10,8 +10,9 @@ XML, JSON
 **HTTP Method:**
 PUT
 
-**Requires Authentication:**
-true
+**Requires**
+ Authentication : true
+ Authorization: should have Register Child permission
 
 **Parameters:**
 Updated fields as @child[ fieldname1 ], child[ fieldname2 ]@
