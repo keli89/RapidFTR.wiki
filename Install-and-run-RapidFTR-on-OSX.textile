@@ -41,6 +41,8 @@ h3. RubyGems
 ** @rake gems:install@ # to install runtime gem dependencies. 
    NOTE: you might get an error: &quot;You have already activated rake 0.x.x, but your Gemfile requires rake 0.8.7. Consider using bundle exec&quot;. 
 In that case just prefix rake commands with &#39;bundle exec&#39;, eg.: @bundle exec rake gems:install@
+   NOTE': you might get an error when you trying execute the bundle install command, on Mac OSX, suggesting that you run &quot;gem install libv8 -v '3.3.10.4'&quot;. It is a therubyracer gems dependency.
+In that case just run this command: @RUBYOPT=-rrubygems gem install therubyracer -v 0.10.2@ and then run @bundle install@ again
 ** @rake couchdb:create@ # to create dev databases (fire up the couchdb application first)
 ** @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
 ** @rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
