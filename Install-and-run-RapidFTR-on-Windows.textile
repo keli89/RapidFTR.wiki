@@ -35,6 +35,10 @@ Move to the root of the RapidFTR project directory, and run the following.
 
 Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
 
+h3. Installing ImageMagick
+
+* Install ImageMagick from here:"http://www.imagemagick.org/script/binary-releases.php" . This is useful for editing the photos. 
+
 h2. To run RapidFTR:
 
 To run RapidFTR, remember to start the dependencies couch and solr using the following commands
