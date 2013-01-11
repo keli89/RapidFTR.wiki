@@ -17,7 +17,11 @@ h3. Java6
 * Install Java6 from "here":http://www.oracle.com/technetwork/java/javase/downloads/jdk6u38-downloads-1877406.html
 
 h3. CouchDB 
-* There's a Windows installer "here":http://people.apache.org/~dch/dist/1.1.1/setup-couchdb-1.1.1_js180_otp_R14B03+fix-win32-crypto.exe
+* Here are some links to installers at the time of writing this wiki:
+** "Apache":http://people.apache.org/~dch/dist/
+*** "CouchDB 1.1.1":http://people.apache.org/~dch/dist/1.1.1/setup-couchdb-1.1.1_js180_otp_R14B03+fix-win32-crypto.exe
+** "GitHub Downloads":https://github.com/dch/couchdb/downloads
+*** "CouchDB 1.1.1":https://github.com/downloads/dch/couchdb/setup-couchdb-1.1.1_js185_otp_R14B03+fix-win32-crypto.exe
 * Remember to start it :)
 
 h3. Git
