@@ -37,7 +37,7 @@ Note that each time a new database is added to the application (this won't happe
 
 h3. Installing ImageMagick
 
-* Install ImageMagick from here:"http://www.imagemagick.org/script/binary-releases.php" . This is useful for editing the photos. 
+* Install ImageMagick from "here":http://www.imagemagick.org/script/binary-releases.php . This is useful for editing the photos. 
 
 h2. To run RapidFTR:
 
