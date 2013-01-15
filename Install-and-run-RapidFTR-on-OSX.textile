@@ -1,75 +1,53 @@
 To get RapidFTR running on your machine while it&#39;s in a dev environment, you&#39;ll need to install the following:
 
-h3. CouchDB 
-* Install &#39;Couchbase Single Server&#39; at Couchio site: &quot;http://www.couchbase.com/downloads&quot;:http://www.couchbase.com/downloads
-NOTE: version 1.1.2 won&#39;t work. Please use version 1.1.1
-Update (2011/11/21) 1.1.1 is no longer available. We used Community Edition of 1.2 and everything works fine OS X Lion
+h3. CouchDB
+* Install from Apache:http://couchdb.apache.org/
+* You can also install via homebrew: @brew install couchdb@
+** If you install couchDB by Homebrew, it may hang on the final make, CTRL+C and run brew install -v couchdb 
 
-Follow instruction here: http://wiki.apache.org/couchdb/Installing_on_OSX#Let.27s_get_brewing.21
-* If you install couchDB by Homebrew, it may hang on the final make, CTRL+C and run brew install -v couchdb 
-
-h3. Git
-* &quot;See GitHub&#39;s advice here.&quot;:http://help.github.com/mac-git-installation/
-* Clone our GitHub Repository: &quot;http://github.com/jorgej/RapidFTR&quot;:http://github.com/jorgej/RapidFTR.
-
-h3. Port
-* Port is a package manager that comes with MacPorts. Get MacPorts version for your operating system at: &quot;https://distfiles.macports.org/MacPorts/&quot;:https://distfiles.macports.org/MacPorts/. After the installation run @$ port@ command to make sure that MacPorts was installed successfully. 
-
-h3. [Optional] A newer version of libxml2.
-* Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX. Macports is a quick way to get a newer version (@sudo port install libxml2@). _Consider running (@sudo port selfupdate@) first to ensure you get the latest version available._
+h3. [Optional] Newer libxml2
+* Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX.
+* If you use Macports, run: @port install libxml2@
+* If you use homebrew, run: @brew install libxml2@
 
 h3. ImageMagick
-* Macports is a quick way to get ImageMagick (@sudo port install imagemagick@). _Consider running (@sudo port selfupdate@) first to ensure you get the latest version available._
+* Macports: @port install imagemagick@
+* Homebrew: @brew install imagemagick@
 
-h3. Ruby 1.8.7
-* We recommend &quot;RVM&quot;:http://rvm.beginrescueend.com/ and a dedicated &quot;RVM gemset&quot;:http://rvm.beginrescueend.com/gemsets/ for RapidFTR. Even if you generally use the system version of Ruby, you may want to use an RVM version for RapidFTR to take advantage of gemsets. Gemsets can&#39;t be used with the system Ruby.
+h3. XCode and Command Line Tools
+* Install XCode
+* From XCode -> Preferences, install Command Line Tools
 
-h3. [Optional] Install rvm and create and use a gemset
+h3. Git
+* Git should be bundled with the command line tools
+* If not, "See GitHub&#39;s advice here":http://help.github.com/mac-git-installation/
+* Clone our GitHub Repository: @git clone git://github.com/rapidftr/RapidFTR.git@
+
+h3. Ruby 1.8.7 via RVM
+* We recommend &quot;RVM&quot;:http://rvm.beginrescueend.com/ and a dedicated &quot;RVM gemset&quot;:http://rvm.beginrescueend.com/gemsets/ for RapidFTR
 * Follow RVM&#39;s &quot;install instructions&quot;:http://rvm.beginrescueend.com/rvm/install/.
-* Do one of the following:
-** For Mac OS X 10.6.x and 10.7.x with Xcode 4.2 installed, to install ruby 1.8.7 you will need to (@sudo port install apple-gcc42@) and (@CC=/opt/local/bin/gcc-apple-4.2 rvm install 1.8.7@). This gets around an incompatibility with LLVM.
-** Otherwise, install ruby 1.8.7 (@rvm install 1.8.7@).
-* Switch the current shell to use this version (@rvm use 1.8.7@).
-* Create a gemset for RapidFTR (@rvm gemset create rapid_ftr@) and switch to use it (@rvm gemset use rapid_ftr@).
-* If you now run (@rvm info@), it should show your GEM_HOME with rapid_ftr at the end, for example (GEM_HOME:     &quot;/Users/name/.rvm/gems/ruby-1.8.7-p330@rapid_ftr&quot;)
-* Running (@gem list@) should show no, or very few gems. I have only rake.
+* You need Apple GCC to compile Ruby 1.8.7:
+** Homebrew: @brew install apple-gcc42@
+** Macports: @port install apple-gcc42@
+* Install Ruby 1.8.7 by running: @CC=/opt/local/bin/gcc-4.2 rvm install 1.8.7@
+* If you have RVM correctly configured, then just @cd <path-to-rapidftr-codebase>@, RVM will automatically create and use a gemset
+* Otherwise, run: @rvm --create use 1.8.7@rapidftr@
 
-h3. RubyGems
-* Once you&#39;ve got RubyGems going, you need to *gem install bundler*. Bundler will fetch the other gems.
-* Move to the root of the RapidFTR project directory, and run the following.
-** @bundle install@ # to retrieve gems based on the *Gemfile*
-** @rake gems:install@ # to install runtime gem dependencies. 
-   NOTE: you might get an error: &quot;You have already activated rake 0.x.x, but your Gemfile requires rake 0.8.7. Consider using bundle exec&quot;. 
-In that case just prefix rake commands with &#39;bundle exec&#39;, eg.: @bundle exec rake gems:install@
-   NOTE': you might get an error when you trying execute the bundle install command, on Mac OSX, suggesting that you run &quot;gem install libv8 -v '3.3.10.4'&quot;. It is a therubyracer gems dependency.
-In that case just run this command: @RUBYOPT=-rrubygems gem install therubyracer -v 0.10.2@ and then run @bundle install@ again
-** @rake couchdb:create@ # to create dev databases (fire up the couchdb application first)
-** @rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
-** @rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
-* Note that each time a new database is added to the application (this won&#39;t happen often) you&#39;ll have to rerun the @rake couchdb:create@ command.
+h3. RubyGems and Bundler
+* @gem install bundler@
+* @bundle install@
+* And you're set
+* Always run rake with @bundle exec rake ...@ to ensure that proper version of rake is loaded
 
 h2. To run RapidFTR:
 
-From the command line, go to the folder where your GitHub repo is and enter this command:
-@rake app:run@
-which will start SolR and the application server
-
-Open CouchDBX
-
-in a browser, go to:
-
-&quot;http://localhost:3000/children&quot;:http://localhost:3000/children
-&quot;http://localhost:3000/users/&quot;:http://localhost:3000/users/
-
-*username*: rapidftr *password*: rapidftr
-
-CouchDB itself should be running here: &quot;http://localhost:5984&quot;:http://localhost:5984
-You should also be able to see the built-in database admin tool, Futon, here: &quot;http://localhost:5984/_utils/&quot;:http://localhost:5984/_utils/
+* First, reset your database by running @bundle exec rake app:reset@
+* Then start RapidFTR by running @rake app:run@
 
 h2. Rake: Cucumber &amp; RSpec Tests:
 Ensure that you have CouchDB and sunspot-solr running (rake sunspot:start).
 
 * To run cucumber tests, type in the command line: 
-@rake cucumber@
-* To run rspec tests, type in the command line: 
-@rake spec@
+@rake cucumber:all@
+* To run rspec and jasmine tests, type in the command line: 
+@rake spec jasmine:ci@
