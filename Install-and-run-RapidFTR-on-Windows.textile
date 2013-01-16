@@ -58,5 +58,7 @@ You should also be able to see the built-in database admin tool, Futon, here: "h
 
 h2. Cucumber & RSPEC Tests:
 
-To run cucumber tests, type in the command line: @rake cucumber@
+To run cucumber tests, type in the command line: @rake cucumber:all@
+To run a specific cucumber test use the command : @cucumber <path_to_feature>@
 To run rspec tests, type in the command line: @rake spec@
+To run a specific rspec test use, @rspec <path to the spec>@
