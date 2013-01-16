@@ -47,7 +47,7 @@ h2. To run RapidFTR:
 
 To run RapidFTR, remember to start the dependencies couch and solr using the following commands
 * If you have installed couch from the above steps, start it from your Start -> All Programs -> Apache CouchDB -> Start CouchDB
-* Start solr from the Git Bash using the command @rake sunspot:clean_start@ This will run solr in foreground  
+* Start solr from the Git Bash using the command @rake sunspot:clean_start SOLR_DATA_DIR="<Solr_data_dir>"@. Make sure that the path to the solr data dir doesn't have the special characters. This will run solr in foreground. Ex: rake sunspot:clean_start SOLR_DATA_DIR="C:\/"  
 * Open a new Git Bash window and go to the folder where your GitHub RapidFTR repo is and enter this command:
 @rails s@
 
