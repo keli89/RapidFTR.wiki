@@ -39,3 +39,17 @@ In order to synchronize the data across the camps, camp1 should share its synchr
 ### Synchronisation will also work in multi server mode:
 
 ![Alt Multi Server.png](images/Multi Server.png)
+
+## 3. Securing the Synchronisation process and More Technical Details
+
+Below are some of the technical stuff which goes in background during the synchronisation process. There are also some security bits to follow for the production deployments.
+
+* When ever System Users are created(if you are following above example, this should be done in camp1) using the RapidFTR application, these details would be directly captured under _users database of couchdb. _users is the general purpose database which couchdb uses to authenticate the users during replication process.
+* Once the server is configured(this would be done in camp2 after receiving the username, password and url) and saved, the first request go to the application which is residing in the "url" specified during the server configuration, gets the required databases to replicate. Once we know the list of required databases, we push an entry into _replicator database of couchdb for each database to replicate. _replicator database does most of the heavy lifting around synchronisation and document conflict management. Couchdb writes back some important stats(_replication_stats, _replication_state, _replication_state_time) into the _replication database for each replication entry. We consume this statuses to display them back to the user.
+* Couchdb never copies the revisions of the data during the synchronisation. 
+
+### Security bits for deploying RapidFTR which includes server to server synchronisation
+
+* Though couchdb supports ssl by default, its a bit of pain for the system admin to configure the ssl certificates/permissions in the couchdb(either through futon or directly from the local.ini). If the application is served through some webserver like nginx or apache, its highly recommended to enable the ssl at the application level and proxy the requests to the couchdb. 
+* For server to server synchronization to work, we need to expose the couchdb to world. To avoid unnecessary issues around authentication, its highly recommended to enable  `require_valid_user = true` in local.ini. This will challenge the users with basic authentication if any one wants to directly access couchdb. 
+* Couchdb1.2 has loads of improvements around the optimisation of replication and with security around how the user passwords to be shown to the users through futon admin. Its again highly recommended to use couchdb1.2 for production deployments.
