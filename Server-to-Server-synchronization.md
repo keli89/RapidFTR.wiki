@@ -50,7 +50,7 @@ Below are some of the technical stuff which goes in background during the synchr
 * More details about replication could be found at the [couchdb wiki](http://wiki.apache.org/couchdb/Replication)
 * To know more about couchdb's `_replicator` database have a look at this gist https://gist.github.com/832610
 
-### Security bits for deploying RapidFTR which includes server to server synchronisation
+### Security bits for deploying RapidFTR during server to server synchronisation
 
 * Though couchdb supports ssl by default, its a bit of pain for the system admin to configure the ssl certificates/permissions in the couchdb(either through futon or directly from the local.ini). If the application is served through some webserver like nginx or apache, its highly recommended to enable the ssl at the application level and proxy the requests to the couchdb. If you are interested to try the couchdb ssl for replication have a look at this [link](http://wiki.apache.org/couchdb/How_to_enable_SSL)
 * For server to server synchronization to work, we need to expose the couchdb to world. To avoid unnecessary issues around authentication, its highly recommended to enable  `require_valid_user = true` in local.ini. This will challenge the users with basic authentication if any one wants to directly access couchdb. 
