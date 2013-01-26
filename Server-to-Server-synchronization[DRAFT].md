@@ -17,7 +17,7 @@ The following pictures along with some relevant description would help you under
 
 ### Overview of how synchronisation works
 
-For secured synchronisation of data across the servers we need to enable some kind of authentication for the couchdb servers. Couchdb by default have the concept of system admins, database admins and general admins. We will be leveraging this to create system admins from RapidFTR application. Once we create the system users we can share this credentials along with the application url for other server whom we authorize to synchronize with(continue reading for more details). 
+For secured synchronisation of data across the servers we need to enable some kind of authentication for the couchdb servers. Couchdb by default have the concept of Server admins, database admins and database readers. We will be leveraging this to create Server admins from RapidFTR application. Once we create the system users we can share this credentials along with the application url for other server whom we authorize to synchronize with(continue reading for more details). 
 
 Consider camp1 was first established in the emergency and field workers started capturing the data into the camp1 server. Due to the heavy influx of refugees lead agency decided to have one more camp(camp2) in a near distance. In order to avoid the duplicate entries and the other reasons we discussed above, camp2 should be have same data before it(camp2) could be used for data capturing. 
 
@@ -40,7 +40,7 @@ In order to synchronize the data across the camps, camp1 should share its synchr
 
 ![Alt Multi Server.png](images/Multi Server.png)
 
-## 3. Securing the Synchronisation process and More Technical Details
+## 3. Securing the Synchronisation process and more technical details
 
 Below are some of the technical stuff which goes in background during the synchronisation process. There are also some security bits to follow for the production deployments.
 
@@ -50,6 +50,6 @@ Below are some of the technical stuff which goes in background during the synchr
 
 ### Security bits for deploying RapidFTR which includes server to server synchronisation
 
-* Though couchdb supports ssl by default, its a bit of pain for the system admin to configure the ssl certificates/permissions in the couchdb(either through futon or directly from the local.ini). If the application is served through some webserver like nginx or apache, its highly recommended to enable the ssl at the application level and proxy the requests to the couchdb. 
+* Though couchdb supports ssl by default, its a bit of pain for the system admin to configure the ssl certificates/permissions in the couchdb(either through futon or directly from the local.ini). If the application is served through some webserver like nginx or apache, its highly recommended to enable the ssl at the application level and proxy the requests to the couchdb. If you are interested to try the couchdb ssl for replication have a look at this [link](http://wiki.apache.org/couchdb/How_to_enable_SSL)
 * For server to server synchronization to work, we need to expose the couchdb to world. To avoid unnecessary issues around authentication, its highly recommended to enable  `require_valid_user = true` in local.ini. This will challenge the users with basic authentication if any one wants to directly access couchdb. 
 * Couchdb1.2 has loads of improvements around the optimisation of replication and with security around how the user passwords to be shown to the users through futon admin. Its again highly recommended to use couchdb1.2 for production deployments.
