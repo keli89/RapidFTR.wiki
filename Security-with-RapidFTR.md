@@ -16,4 +16,4 @@ Here are some security bits which we've covered in the current web/android app. 
 * General authentication and authorization(based on roles) is implemented
 * Supports backing up of data to a different server and this is helpful to recover the data at any point of time. 
 * If we are looking at the data level security in the webapp, its not yet done and we need to get some real usecase to do the same. What I meant by data level security is, encrypting our couchdb so that no one can barge into the server and see the data. Encrypting/safety of db could be a possible requirement if we are doing he netbook installation where the database is open for any user who logs in into the netbook.
-* **More information on Web security is documented [here](https://github.com/rapidftr/RapidFTR/wiki/role-permissions)** 
+* **More information on Web security is documented [here](https://github.com/rapidftr/RapidFTR/wiki/Web-Authorization)** 
