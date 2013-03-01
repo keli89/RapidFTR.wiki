@@ -1,9 +1,8 @@
 To get RapidFTR running on your machine while it&#39;s in a dev environment, you&#39;ll need to install the following:
 
 h3. CouchDB
-* Install from Apache:http://couchdb.apache.org/
-* You can also install via homebrew: @brew install couchdb@
-** If you install couchDB by Homebrew, it may hang on the final make, CTRL+C and run brew install -v couchdb 
+* Preferred method is to install the Native Mac App directly from "Apache CouchDB Website":http://couchdb.apache.org/
+* You can also install via homebrew: @brew install -v couchdb@, but this is generally not recommended as it takes very long to install and compile erlang+couch, with the potential to run into many problems
 
 h3. [Optional] Newer libxml2
 * Nokogiri, a dependency of webrat and cucumber, will complain about the version that comes with OSX.
