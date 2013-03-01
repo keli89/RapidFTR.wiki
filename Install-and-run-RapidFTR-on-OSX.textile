@@ -41,7 +41,7 @@ h3. RubyGems and Bundler
 h2. To run RapidFTR:
 
 * First, reset your database by running @bundle exec rake app:reset@
-* Then start RapidFTR by running @rake app:run@
+* Then start RapidFTR by normally running @rails server@
 
 h2. Rake: Cucumber &amp; RSpec Tests:
 Ensure that you have CouchDB and sunspot-solr running (rake sunspot:start).
