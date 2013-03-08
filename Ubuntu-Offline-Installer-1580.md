@@ -1,0 +1,63 @@
+In some situations, we may need to install RapidFTR in places where there is no internet connectivity. Hence we need an offline installer package which can then be installed offline via a CD or USB drive.
+
+## General Workflow:
+
+* Create the package in a separate, Sys-Admin machine, with full access to internet
+* Copy it to the field in a CD or USB or any other medium
+* Install it on a Field Netbook, which does not have any internet connection
+
+## Assumptions
+
+* Ubuntu 12.04
+
+## In the Sys-Admin machine
+
+First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to create the offline installer package.
+
+### Download the External Dependencies
+
+* Before you do anything, first download the necessary dependencies
+* **Don't** use the RapidFTR folder for this
+* Create a separate folder where you want to download all the dependencies, and run:
+```
+sudo apt-add-repository ppa:longsleep/couchdb
+sudo apt-get update
+sudo apt-get --print-uris --yes install couchdb imagemagick openjdk-7-jdk ruby1.8 thin openssh-server rubygems1.8 libxslt-dev libxml2-dev build-essential | grep ^\\' | cut -d\\' -f2 > /tmp/dependencies.txt
+wget -i /tmp/dependencies.txt
+```
+
+### Create the Installer DEB
+
+* Ensure that you've downloaded the dependencies separately first
+* Now install some of the dependencies, just to generate the installer package:
+```
+sudo apt-get install --yes ruby1.8 ruby1.8-dev rubygems1.8 libxml2-dev libxslt1-dev build-essential git openssh-server
+sudo gem install bundler -v 1.3.1
+sudo gem install fpm
+```
+* Get the latest RapidFTR codebase from git, and run the following command from the RapidFTR folder:
+```
+sudo lib/tasks/ubuntu/package.sh
+```
+* This will copy all RapidFTR files into /usr/lib/rapidftr temporarily, and will create a "deb" file out of it
+* In your current folder the deb file should now be present
+
+## Copying to a CD or USB
+
+Once the dependencies are downloaded and the installer package is created, they can now be copied over to any medium for distribution.
+
+* Copy the rapidftr-x.y.deb which was generated
+* Also copy all the external dependencies that were downloaded in the first step
+
+## In the Target Ubuntu NetBook
+
+In the target netbook, now RapidFTR can be installed even without any internet connectivity.
+
+* First install all the external dependencies:
+```
+sudo dpkg -i *.deb
+```
+* Then install the RapidFTR deb:
+```
+sudo dpkg -i rapidftr-x.y.deb
+```
