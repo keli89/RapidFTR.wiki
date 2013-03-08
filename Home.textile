@@ -30,6 +30,7 @@ h4. Server Development
 * [[Install and run RapidFTR on Windows]]
 * "Seeding CouchDB":http://wiki.github.com/rapidftr/RapidFTR/initializing-couchdb
 * "Offline Installation in Ubuntu":wiki/Ubuntu-Offline-Installer-1580
+* "Offline Installation in Windows":wiki/Windows-Offline-Installer-1580
 
 h4. Blackberry client Development
 * "Working on the Blackberry client":https://github.com/rapidftr/RapidFTR---BlackBerry-Edition/wiki
