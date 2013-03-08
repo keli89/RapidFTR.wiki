@@ -1,5 +1,7 @@
 In some situations, we may need to install RapidFTR in places where there is no internet connectivity. Hence we need an offline installer package which can then be installed offline via a CD or USB drive.
 
+## NOTE: The instructions are more important than the attached code
+
 ## General Workflow:
 
 * Create the package in a separate, Sys-Admin machine, with full access to internet
@@ -22,7 +24,7 @@ First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to
 ```
 sudo apt-add-repository ppa:longsleep/couchdb
 sudo apt-get update
-sudo apt-get --print-uris --yes install couchdb imagemagick openjdk-7-jdk ruby1.8 thin openssh-server rubygems1.8 libxslt-dev libxml2-dev build-essential | grep ^\\' | cut -d\\' -f2 > /tmp/dependencies.txt
+sudo apt-get --print-uris --yes install couchdb imagemagick openjdk-7-jdk ruby1.8 thin openssh-server rubygems1.8 libxslt-dev libxml2-dev libzip2 libzip-dev build-essential | grep ^\\' | cut -d\\' -f2 > /tmp/dependencies.txt
 wget -i /tmp/dependencies.txt
 ```
 * Ensure that you now have a big bunch of deb files in this folder
@@ -32,7 +34,7 @@ wget -i /tmp/dependencies.txt
 * Ensure that you've downloaded the dependencies separately first
 * Now install some of the dependencies, just to generate the installer package:
 ```
-sudo apt-get install --yes ruby1.8 ruby1.8-dev rubygems1.8 libxml2-dev libxslt1-dev build-essential git openssh-server
+sudo apt-get install --yes ruby1.8 ruby1.8-dev rubygems1.8 libxml2-dev libxslt1-dev build-essential git libzip2 libzip-dev openssh-server
 sudo gem install bundler -v 1.3.1
 sudo gem install fpm
 ```
