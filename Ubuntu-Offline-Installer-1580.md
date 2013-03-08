@@ -32,6 +32,10 @@ wget -i /tmp/dependencies.txt
 ### Create the Installer DEB
 
 * Ensure that you've downloaded the dependencies separately first
+* Make sure that gem installs do not install unnecessary documentation:
+```
+echo "gem: --no-ri --no-rdoc" > /etc/gemrc
+```
 * Now install some of the dependencies, just to generate the installer package:
 ```
 sudo apt-get install --yes ruby1.8 ruby1.8-dev rubygems1.8 libxml2-dev libxslt1-dev build-essential git libzip2 libzip-dev openssh-server
@@ -41,7 +45,7 @@ sudo gem install fpm
 * Get the latest RapidFTR codebase from git, and run the following command from the RapidFTR folder:
 ```
 git clone https://github.com/rapidftr/RapidFTR.git
-cd rapidftr
+cd Rapidftr
 sudo lib/tasks/ubuntu/package.sh
 ```
 * This will copy all RapidFTR files into /usr/lib/rapidftr temporarily, and will create a "deb" file out of it
