@@ -25,6 +25,7 @@ sudo apt-get update
 sudo apt-get --print-uris --yes install couchdb imagemagick openjdk-7-jdk ruby1.8 thin openssh-server rubygems1.8 libxslt-dev libxml2-dev build-essential | grep ^\\' | cut -d\\' -f2 > /tmp/dependencies.txt
 wget -i /tmp/dependencies.txt
 ```
+* Ensure that you now have a big bunch of deb files in this folder
 
 ### Create the Installer DEB
 
@@ -40,14 +41,14 @@ sudo gem install fpm
 sudo lib/tasks/ubuntu/package.sh
 ```
 * This will copy all RapidFTR files into /usr/lib/rapidftr temporarily, and will create a "deb" file out of it
-* In your current folder the deb file should now be present
+* "rapidftr-x.y.deb" should now be present in your current folder
 
 ## Copying to a CD or USB
 
 Once the dependencies are downloaded and the installer package is created, they can now be copied over to any medium for distribution.
 
-* Copy the rapidftr-x.y.deb which was generated
-* Also copy all the external dependencies that were downloaded in the first step
+* Copy all the external dependencies that were downloaded in the first step
+* Copy the rapidftr-x.y.deb which was generated in the second step
 
 ## In the Target Ubuntu NetBook
 
