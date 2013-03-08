@@ -31,7 +31,7 @@ First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to
   * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - download the static, x86 release
   * DotNet Framework (4.0 for XP SP3, 4.5 for Vista and above)
   * [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-  * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP
+  * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
   * [WiX 3.7](http://www.wixtoolset.org/) - the Installer toolset
 
 Copy all these to the CD or USB that you intend to distribute.
@@ -40,8 +40,8 @@ Copy all these to the CD or USB that you intend to distribute.
 
 * Install the following for creating the package:
   * RailsInstaller
-  * Windows Imaging Component
-  * DotNet Framework
+  * Windows Imaging Component (wic_x86_enu.exe) (only for XP)
+  * DotNet Framework (4.0 for XP, 4.5 for Vista and above)
   * Java Development Kit
   * WiX
 * Rest of the steps are done in a command prompt
@@ -57,6 +57,11 @@ echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
 gem install rubygems-update -v 1.8.25
 update_rubygems
+```
+* Download RapidFTR code:
+```
+git clone https://github.com/rapidftr/RapidFTR.git
+cd RapidFTR
 ```
 * Download the gems:
 ```
