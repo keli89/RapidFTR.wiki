@@ -38,6 +38,8 @@ sudo gem install fpm
 ```
 * Get the latest RapidFTR codebase from git, and run the following command from the RapidFTR folder:
 ```
+git clone https://github.com/rapidftr/RapidFTR.git
+cd rapidftr
 sudo lib/tasks/ubuntu/package.sh
 ```
 * This will copy all RapidFTR files into /usr/lib/rapidftr temporarily, and will create a "deb" file out of it
