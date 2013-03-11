@@ -39,7 +39,7 @@ echo "gem: --no-ri --no-rdoc" > /etc/gemrc
 * Now install some of the dependencies, just to generate the installer package:
 ```
 sudo apt-get install --yes ruby1.8 ruby1.8-dev rubygems1.8 libxml2-dev libxslt1-dev build-essential git libzip2 libzip-dev openssh-server
-sudo gem install bundler -v 1.3.1
+sudo gem install bundler -v 1.2.5
 sudo gem install fpm
 ```
 * Get the latest RapidFTR codebase from git, and run the following command from the RapidFTR folder:
