@@ -80,6 +80,7 @@ cd lib\tasks\windows
 candle -ext WixUtilExtension RapidFTR.wxs
 light  -ext WixUtilExtension -ext WixUIExtension RapidFTR.wixobj
 ```
+The last step may throw some warnings, ignore them as long as everything says "warning".
 
 ## Debugging the Installer
 
