@@ -53,7 +53,7 @@ echo gem: --no-ri --no-rdoc > "C:\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\Program Files\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
-Some of these commands may fail, but don't worry, one of these files will make sure that Gem documentation is not downloaded.
+Some of the above "echo" commands may fail, but don't worry, one of these files will make sure that Gem documentation is not downloaded.
 * Update RubyGems version
 ```
 gem install rubygems-update -v 1.8.25
