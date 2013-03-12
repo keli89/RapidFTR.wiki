@@ -45,7 +45,7 @@ Copy all these to the CD or USB that you intend to distribute.
   * Java Development Kit
   * WiX
 * Rest of the steps are done in a command prompt
-* Download all the required gems, but first make sure they don't install unnecessary Gem documentation:
+* *Optional* Make sure that third-party gem documentations are not installed, since they take a long time. Some of the "echo" commands may fail, but don't worry, its enough if one of these commands succeeds, and anyways this is an optional step that reduces your download time and doesn't affect the installer:
 ```
 echo gem: --no-ri --no-rdoc > "C:\Documents and Settings\All Users\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\Documents and Settings\All Users\Application Data\gemrc"
@@ -53,7 +53,6 @@ echo gem: --no-ri --no-rdoc > "C:\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\Program Files\gemrc"
 echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
-Some of the above "echo" commands may fail, but don't worry, one of these files will make sure that Gem documentation is not downloaded.
 * Update RubyGems version
 ```
 gem install rubygems-update -v 1.8.25
