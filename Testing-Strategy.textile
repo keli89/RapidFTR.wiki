@@ -68,3 +68,10 @@ h3. Unit & Functional Test Guidelines for Developers
 We would like to have unit test that cover all the scenarios (positive & negative) and functional tests for the happy path scenario.
 
 Please do see some of the older commits done by other developers for better understanding, or send an email for clarifications to the RapidFTR mailing list.
+
+h3. Running Tests
+
+* To run unit tests:
+`bundle exec rake spec jasmine:ci`
+* To run cucumber tests:
+`bundle exec rake cucumber:all`
