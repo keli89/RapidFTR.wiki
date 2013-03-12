@@ -72,6 +72,6 @@ Please do see some of the older commits done by other developers for better unde
 h3. Running Tests
 
 * To run unit tests:
-`bundle exec rake spec jasmine:ci`
+```bundle exec rake spec jasmine:ci```
 * To run cucumber tests:
-`bundle exec rake cucumber:all`
+```bundle exec rake cucumber:all```
