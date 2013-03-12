@@ -66,11 +66,10 @@ cd RapidFTR
 * Download the gems:
 ```
 del Gemfile.lock
-bundle install --path=vendor\bundle --without cucumber development test
+bundle install --path=vendor\bundle
 ```
 * Zip the entire codebase into one file:
 ```
-set RAILS_ENV=standalone
 bundle exec rake windows:package
 ```
 * Generate the package using WiX:
