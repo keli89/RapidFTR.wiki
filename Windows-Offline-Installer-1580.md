@@ -66,6 +66,7 @@ cd RapidFTR
 ```
 * Download the gems:
 ```
+del Gemfile.lock
 bundle install --path=vendor\bundle --without cucumber development test
 ```
 * Zip the entire codebase into one file:
