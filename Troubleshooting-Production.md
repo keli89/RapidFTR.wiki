@@ -1,4 +1,4 @@
-See the [[Architectural Overview]] to get an understanding of the parts of RapidFTR.
+See the [[Architectural Overview]] to get an understanding of the parts of RapidFTR. The following are common methodologies to troubleshoot the application.
 
 ## No pages are getting served:
 
