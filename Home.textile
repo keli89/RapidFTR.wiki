@@ -44,6 +44,7 @@ h4. Android client Development
 h3. Production Deployment
 * [[Production Server Setup]]
 * [[Troubleshooting Production]]
+* [[Production Failover Setup]]
 * [[Setting up a new Blackberry]] 
 
 ***
