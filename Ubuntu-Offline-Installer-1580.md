@@ -32,7 +32,7 @@ wget -i /tmp/dependencies.txt
 ### Create the Installer DEB
 
 * Ensure that you've downloaded the dependencies separately first
-* Make sure that gem installs do not install unnecessary documentation:
+* Make sure that gem installs do not install unnecessary documentation:(Skip if this fails)
 ```
 echo "gem: --no-ri --no-rdoc" > /etc/gemrc
 ```
