@@ -30,7 +30,7 @@ First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to
   * [CouchDB](http://couchdb.apache.org/)
   * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - download the static, x86 release
   * [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
-  * [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+  * [Java Development Kit]( http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
   * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
   * [WiX 3.7](http://www.wixtoolset.org/) - the Installer toolset
 
