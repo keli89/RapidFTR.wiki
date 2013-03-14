@@ -73,3 +73,8 @@ sudo dpkg -i *.deb
 ```
 sudo dpkg -i rapidftr-x.y.deb
 ```
+
+## Start/Stop/Restart RapidFTR server:
+```
+sudo rapidftr-server start|stop|restart
+```
