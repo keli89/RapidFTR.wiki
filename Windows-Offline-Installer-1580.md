@@ -73,7 +73,7 @@ copy <path-to-7za.exe> lib\tasks\windows\
 ```
 * Zip the entire codebase into one file:
 ```
-lib\tasks\windows\7za.exe a -tzip lib\tasks\windows\Codebase.zip .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows
+lib\tasks\windows\7za.exe a -tzip lib\tasks\windows\Codebase.zip .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows -xr!log -xr!tmp
 ```
 * Generate the package using WiX:
 ```
