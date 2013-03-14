@@ -66,6 +66,9 @@ cd RapidFTR
 ```
 del Gemfile.lock
 bundle install --path=vendor\bundle
+```
+* Compile the assets (NOTE: this may take quite some time)
+```
 bundle exec rake app:assets_precompile
 ```
 * Copy **7za.exe** from the 7-Zip software into "lib\tasks\windows"
