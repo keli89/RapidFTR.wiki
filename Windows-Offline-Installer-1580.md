@@ -72,7 +72,7 @@ bundle install --path=vendor\bundle
 * Zip the entire codebase into one file:
 ```
 <path-to-7za.exe>\7za.exe a -tzip Codebase.jar .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows
-move Codebase.jar lib\tasks\windows\
+move /Y Codebase.jar lib\tasks\windows\
 ```
 * Generate the package using WiX:
 ```
