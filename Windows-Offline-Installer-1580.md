@@ -25,25 +25,26 @@ First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to
 
 ## Download external dependencies
 
-* Download the following setup files:
-  * [RailsInstaller](http://railsinstaller.org/windows) - download the Windows Ruby 1.8 version
-  * [CouchDB](http://couchdb.apache.org/)
-  * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - download the static, x86 release
-  * [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
-  * [Java Development Kit]( http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
-  * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
-  * [WiX 3.7](http://www.wixtoolset.org/) - the Installer toolset
+* Download the following setup files (refer to footnote at end of this page for download locations):
+  * RailsInstaller
+  * CouchDB
+  * ImageMagick
+  * WiX 3.7
+  * Windows Imaging Component
+  * DotNet Framework
+  * Java Development Kit
 
 Copy all these to the CD or USB that you intend to distribute.
 
 ## Create the Installer
 
-* Install the following for creating the package:
+* To create the installer, you must first install the following software in this order (refer to footnotes at end of this page for download instructions):
   * RailsInstaller
-  * Windows Imaging Component (wic_x86_enu.exe) (only for XP)
+  * Windows Imaging Component (wic_x86_enu.exe) (install this only for Windows XP)
   * DotNet Framework (4.0 for XP, 4.5 for Vista and above)
   * Java Development Kit
   * WiX
+  * 7-Zip (make a note where 7za.exe is present)
 * Rest of the steps are done in a command prompt
 * *Optional* Make sure that third-party gem documentations are not installed, since they take a long time. Some of the "echo" commands may fail, but don't worry, its enough if one of these commands succeeds, and anyways this is an optional step that reduces your download time and doesn't affect the installer:
 ```
@@ -70,12 +71,13 @@ bundle install --path=vendor\bundle
 ```
 * Zip the entire codebase into one file:
 ```
-bundle exec rake windows:package
+<path-to-7za.exe>\7za.exe a -tzip Codebase.jar .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows
+move Codebase.jar lib\tasks\windows\
 ```
 * Generate the package using WiX:
 ```
-set PATH=%PATH%;"C:\Program Files\WiX Toolset v3.7\bin"
 cd lib\tasks\windows
+set PATH=%PATH%;"C:\Program Files\WiX Toolset v3.7\bin"
 candle -ext WixUtilExtension RapidFTR.wxs
 light  -ext WixUtilExtension -ext WixUIExtension RapidFTR.wixobj
 ```
@@ -102,3 +104,16 @@ Once the dependencies are downloaded and the installer package is created, they 
 * Finally install RapidFTR.msi
 * During the first installation - you will be prompted if you have a CouchDB username/password. Say no - and it will create a default CouchDB username and password
 * During subsequent installations, say "yes" and enter the CouchDB username/password
+
+## FootNote: Software Download Instructions
+
+* [RailsInstaller](http://railsinstaller.org/windows) - Download the Windows Ruby 1.8 version
+* [CouchDB](http://couchdb.apache.org/) - Download the 1.2.1 Windows version
+* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - Download the static, x86 release (e.g. ImageMagick-x.y.z-Q16-x86-static.exe)
+* [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
+* [Java Development Kit]( http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) - Download the JDK release, not the JRE
+* [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
+* [WiX 3.7](http://www.wixtoolset.org/) - The Installer toolset
+* [7-Zip](http://www.7-zip.org/download.html) - Download the 7-Zip Command Line Version, and extract it. There will be a file called "7za.exe" which is the only file that we need
+* [Google Chrome](http://www.google.com/chrome/eula.html?standalone=1) - Required since we don't support Internet Explorer officially
+* [Firefox](http://getfirefox.com)
