@@ -29,10 +29,8 @@ First step is to get all the dependencies (like CouchDB, Ruby, etc), and then to
   * RailsInstaller
   * CouchDB
   * ImageMagick
-  * WiX 3.7
-  * Windows Imaging Component
-  * DotNet Framework
   * Java Development Kit
+  * Google Chrome or Firefox (we don't support Internet Explorer yet)
 
 Copy all these to the CD or USB that you intend to distribute.
 
@@ -42,8 +40,8 @@ Copy all these to the CD or USB that you intend to distribute.
   * RailsInstaller
   * Windows Imaging Component (wic_x86_enu.exe) (install this only for Windows XP)
   * DotNet Framework (4.0 for XP, 4.5 for Vista and above)
-  * Java Development Kit
   * WiX
+  * Java Development Kit
   * 7-Zip (make a note where 7za.exe is present)
 * Rest of the steps are done in a command prompt
 * *Optional* Make sure that third-party gem documentations are not installed, since they take a long time. Some of the "echo" commands may fail, but don't worry, its enough if one of these commands succeeds, and anyways this is an optional step that reduces your download time and doesn't affect the installer:
@@ -69,10 +67,13 @@ cd RapidFTR
 del Gemfile.lock
 bundle install --path=vendor\bundle
 ```
+* Copy **7za.exe** from the 7-Zip software into "lib\tasks\windows"
+```
+copy <path-to-7za.exe> lib\tasks\windows\
+```
 * Zip the entire codebase into one file:
 ```
-<path-to-7za.exe>\7za.exe a -tzip Codebase.jar .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows
-move /Y Codebase.jar lib\tasks\windows\
+lib\tasks\windows\7za.exe a -tzip lib\tasks\windows\Codebase.zip .\ -xr!.git -xr!spec -xr!test -xr!features -xr!capybara_features -xr!jmeter -xr!lib\tasks\windows
 ```
 * Generate the package using WiX:
 ```
@@ -114,6 +115,6 @@ Once the dependencies are downloaded and the installer package is created, they 
 * [Java Development Kit]( http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) - Download the JDK release, not the JRE
 * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
 * [WiX 3.7](http://www.wixtoolset.org/) - The Installer toolset
-* [7-Zip](http://www.7-zip.org/download.html) - Download the 7-Zip Command Line Version, and extract it. There will be a file called "7za.exe" which is the only file that we need
+* [7-Zip](http://www.7-zip.org/download.html) - Download the 7-Zip Command Line Version, and extract it. There will be a file called "7za.exe" which is the only file that we need. **Make a note of where this 7za.exe is present, we will be needing it**
 * [Google Chrome](http://www.google.com/chrome/eula.html?standalone=1) - Required since we don't support Internet Explorer officially
 * [Firefox](http://getfirefox.com)
