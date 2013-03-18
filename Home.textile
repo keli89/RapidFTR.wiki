@@ -11,6 +11,16 @@ h3. Functional Overview
 * [[Server to Server Synchronization]]
 
 ***
+h3. API
+* [[API Overview]]
+* [[API: Authenticate]]
+* [[API: Create child record]]
+* [[Api: fetch form sections]]
+* [[API: Show all children]]
+* [[API: Show single child]]
+* [[API: Update child record]]
+
+***
 h3. Strategy, Design, and stuff
 * [[Contributing to RapidFTR]]
 * [[Tools being used]]
