@@ -78,3 +78,7 @@ sudo dpkg -i rapidftr-x.y.deb
 ```
 sudo rapidftr-server start|stop|restart
 ```
+## For Server to Server Synchronization
+
+Refer "Security bits for deploying RapidFTR during server to server synchronisation" under [Server To Server Sync](https://github.com/rapidftr/RapidFTR/wiki/Server-to-Server-synchronization)
+
