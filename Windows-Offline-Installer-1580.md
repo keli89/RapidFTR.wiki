@@ -120,5 +120,6 @@ Once the dependencies are downloaded and the installer package is created, they 
 * [Windows Imaging Component](http://www.microsoft.com/en-in/download/details.aspx?id=32) - required only for Windows XP, download "wic_x86_enu.exe"
 * [WiX 3.7](http://www.wixtoolset.org/) - The Installer toolset
 * [7-Zip](http://www.7-zip.org/download.html) - Download the 7-Zip Command Line Version, and extract it. There will be a file called "7za.exe" which is the only file that we need. **Make a note of where this 7za.exe is present, we will be needing it**
-* [Google Chrome](http://www.google.com/chrome/eula.html?standalone=1) - Required since we don't support Internet Explorer officially
+* [Google Chrome](http://www.google.com/chrome/eula.html?standalone=1)
 * [Firefox](http://getfirefox.com)
+* Either Google Chrome or Firefox required since we don't support Internet Explorer
