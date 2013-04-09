@@ -105,7 +105,14 @@ Once the dependencies are downloaded and the installer package is created, they 
 
 ## In the Target Windows NetBook
 
-* First install all the external software one by one
+* First install the following software:
+  * RailsInstaller
+  * CouchDB
+  * ImageMagick
+  * Windows Imaging Component (required only for Windows XP)
+  * DotNet Framework
+  * Java Development Kit
+  * Google Chrome or Firefox
 * Finally install RapidFTR.msi
 * During the first installation - you will be prompted if you have a CouchDB username/password. Say no - and it will create a default CouchDB username and password
 * During subsequent installations, say "yes" and enter the CouchDB username/password
