@@ -87,6 +87,10 @@ candle -ext WixUtilExtension RapidFTR.wxs
 light  -ext WixUtilExtension -ext WixUIExtension RapidFTR.wixobj
 ```
 The last step may throw some warnings, ignore them as long as everything says "warning".
+* Now the installer is generated! It is available at:
+```
+lib\tasks\windows\RapidFTR.msi
+```
 
 ## Debugging the Installer
 
@@ -101,7 +105,7 @@ msiexec /i RapidFTR.msi /l*v Log.txt
 Once the dependencies are downloaded and the installer package is created, they can now be copied over to any medium for distribution.
 
 * Copy all the setup files that were downloaded in the first step
-* Copy lib\tasks\RapidFTR.msi which was generated in the second step
+* Copy RapidFTR.msi which was generated in the second step
 
 ## In the Target Windows NetBook
 
