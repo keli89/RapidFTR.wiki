@@ -19,7 +19,7 @@ h3. Java6
 h3. CouchDB 
 * Here are some links to installers at the time of writing this wiki:
 ** "Apache":http://people.apache.org/~dch/dist/
-*** "CouchDB 1.1.1":http://people.apache.org/~dch/dist/1.1.1/setup-couchdb-1.1.1_js180_otp_R14B03+fix-win32-crypto.exe
+*** "CouchDB 1.1.1":http://people.apache.org/~dch/dist/1.1.1/setup-couchdb-1.1.1_js185_otp_R14B03+fix-win32-crypto.exe
 ** "GitHub Downloads":https://github.com/dch/couchdb/downloads
 *** "CouchDB 1.1.1":https://github.com/downloads/dch/couchdb/setup-couchdb-1.1.1_js185_otp_R14B03+fix-win32-crypto.exe
 * Remember to start it :)
