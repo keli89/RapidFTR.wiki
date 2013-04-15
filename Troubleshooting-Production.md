@@ -32,7 +32,7 @@ You can look at the Couch logs with this command on the server.
 
 `sudo less /var/log/couchdb/couch.log`
 
-## Can view and register new children but get an error page when you try to search
+## Can view and register children, but error page when searching or exporting
 
 Then it's likely Solr is not running. From the server, try this.
 
