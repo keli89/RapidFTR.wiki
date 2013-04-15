@@ -36,11 +36,19 @@ You can look at the Couch logs with this command on the server.
 
 Then it's likely Solr is not running. From the server, try this.
 
-`curl http://localhost:8902/`
+`ps aux | grep java`
 
-You should get a 404 page that provides a link to /solr. If Solr is down, try starting it with this.
+You should see at least one running process like:
 
-`sudo /etc/init.d/solr start`
+`java -Djetty.port=... -Dsolr.data.dir=... -Dsolr.solr.home=...`
+
+If you don't, then Solr is not running. At the same time, if you see multiple Solr process with same `jetty.port`, then that means that multiple Solr instances are running on the same port, which is also a problem. The best thing to do is to kill all these Solr processes and restart them.
+
+```
+killall java
+cd <path-to-rapidftr e.g. /srv/rapid_ftr_production/current>
+RAILS_ENV=production bundle exec rake sunspot:clean_start
+```
 
 If there's some data issue requiring you to **browse the CouchDB data**, you won't be able to access Futon (the CouchDB UI) from your browser due to firewall restrictions. You can access it using ssh port forwarding. From your workstation, log into the server via ssh, adding the `-L` (dash-capital-L argument).
 
