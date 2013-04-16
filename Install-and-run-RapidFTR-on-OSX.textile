@@ -28,7 +28,7 @@ h3. Ruby 1.8.7 via RVM
 * You need Apple GCC to compile Ruby 1.8.7:
 ** Homebrew: @brew install apple-gcc42@
 ** Macports: @port install apple-gcc42@
-* Install Ruby 1.8.7 by running: @CC=/opt/local/bin/gcc-4.2 rvm install 1.8.7@
+* Install Ruby 1.8.7 by running: @CC=/usr/local/bin/gcc-4.2 rvm install 1.8.7@
 * If you have RVM correctly configured, then just @cd <path-to-rapidftr-codebase>@, RVM will automatically create and use a gemset
 * Otherwise, run: @rvm --create use 1.8.7@rapidftr@
 
