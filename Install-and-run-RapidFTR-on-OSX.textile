@@ -33,7 +33,7 @@ h3. Ruby 1.8.7 via RVM
 CC=/usr/local/bin/gcc-4.2 rvm install 1.8.7
 (or)
 rvm install 1.8.7 --with-gcc=clang
-````
+```
 * If you have RVM correctly configured, then just @cd <path-to-rapidftr-codebase>@, RVM will automatically create and use a gemset
 * Otherwise, run: @rvm --create use 1.8.7@rapidftr@
 
