@@ -2,10 +2,10 @@
 Returns a single child record with a specific id.
 
 **URL:**
-http://localhost:3000/children/childid
+http://localhost:3000/api/children/childid
 
 **Formats:** 
-XML, JSON
+JSON
 
 **HTTP Method:**
 GET
@@ -17,4 +17,4 @@ true
 none
 
 **Returns:**
-A single child record in JSON or XML format
+A single child record in JSON format
