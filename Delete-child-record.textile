@@ -5,7 +5,7 @@ Deletes a child record in the system
 http://localhost:3000/children/childid
 
 **Formats:** 
-XML, JSON
+JSON
 
 **HTTP Method:**
 DELETE
