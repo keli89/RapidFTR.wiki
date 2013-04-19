@@ -2,10 +2,10 @@
 Updates a child record in the system
 
 **URL:**
-http://localhost:3000/children/childid
+http://localhost:3000/api/children/childid
 
 **Formats:** 
-XML, JSON
+JSON
 
 **HTTP Method:**
 PUT
