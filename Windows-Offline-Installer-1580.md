@@ -123,7 +123,7 @@ Once the dependencies are downloaded and the installer package is created, they 
 
 ## FootNote: Software Download Instructions
 
-* [RailsInstaller](http://railsinstaller.org/windows) - Download the Windows Ruby 1.8 version
+* [RailsInstaller](http://railsinstaller.org) - **IMPORTANT**: Download the **Windows Ruby 1.8** version
 * [CouchDB](http://couchdb.apache.org/) - Download the 1.2.1 Windows version
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php) - Download the static, x86 release (e.g. ImageMagick-x.y.z-Q16-x86-static.exe)
 * [DotNet Framework]( http://www.microsoft.com/en-in/download/details.aspx?id=17718) (4.0 for XP SP3, 4.5 for Vista and above)
