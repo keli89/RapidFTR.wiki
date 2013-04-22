@@ -56,6 +56,7 @@ echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
 ```
 gem install rubygems-update -v 1.8.25
 update_rubygems
+gem install bundler -v 1.2.5
 ```
 * Download RapidFTR code:
 ```
