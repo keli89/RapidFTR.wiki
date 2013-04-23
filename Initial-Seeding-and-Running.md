@@ -14,8 +14,23 @@
 
 That will create the CouchDB configuration file at `config/couchdb.yml`
 
-## Initial setup and seeding the database
+## Seeding the Database
 
 * Run:
 `bundle exec rake app:reset`
 This will add all the seed data (users and form sections)
+
+## First run:
+
+* Run:
+`bundle exec rake app:run`
+This will compile the assets, start Solr and start a Scheduler job in the background
+
+* You can also run these individually:
+```
+bundle exec rake sunspot:clean_start
+bundle exec rake scheduler:restart
+rails server
+```
+
+Most of the time, you won't need the Scheduler (unless you're doing some work on the Scheduler). So its enough if you just start Solr, and henceforth just use `rails server` normally as in any rails project.
