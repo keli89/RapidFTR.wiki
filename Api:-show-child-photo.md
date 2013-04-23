@@ -2,7 +2,7 @@
 Returns child photos in the system.
 
 **URL:**
-http://localhost:3000/api/child_media/show_photo
+http://localhost:3000/api/children/{:child_id}/{:photo_id}
 
 **Formats:** 
 JSON
@@ -18,7 +18,7 @@ GET
 none
 
 **Returns:**
-All child records in JSON format.
+All child photo in JSON format.
 
 **Exceptions:**
 403 Unauthorized exception if the user is not authorized to view children
