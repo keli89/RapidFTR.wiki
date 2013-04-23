@@ -18,39 +18,6 @@ h5. Form Sections
 
 "Fetch Form Sections":http://wiki.github.com/rapidftr/RapidFTR/API:-Fetch-form-sections
 
-h4. Permissions
-
-Fetch all users
-Fetch all roles
-Fetch all permissions
-
-h4. Photo
-
-Set Photo as primary
-Show thumbnail
-Download primary photo
-Resize photo
-
-h4. audio
-
-Download audio
-
-h4. Black list
-
-Fetch list of blacklisted devices
-Update the blacklisted devices
-
-h4. Export data
-
-Export to csv
-Export to PDF
-Export to photowall
-
-h4. Search methods
-
-Basic search by name or unique id
-Advanced search at field level
-
 h4. API Javascript Test
 
 "How to run JSpec tests":http://wiki.github.com/rapidftr/RapidFTR/how-to-run-jspec-tests
