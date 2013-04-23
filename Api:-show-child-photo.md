@@ -12,7 +12,6 @@ GET
 
 **Requires:**
  Authentication : true
- Authorization: View And Search Child
 
 **Parameters:**
 none
