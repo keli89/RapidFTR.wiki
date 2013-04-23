@@ -1,64 +1,29 @@
 *TESTED ON WINDOWS XP SP3*
 
-To get RapidFTR running on your machine while it's in a dev environment, you'll need to install the following:
+* Install the following software. Refer to the footnotes in [[Windows Offline Installer 1580]] for the latest download links.
+  * RailsInstaller
+  * CouchDB
+  * ImageMagick
+  * Java Development Kit
+  * Google Chrome or Firefox (we don't support Internet Explorer yet)
 
-h3. Ruby environment(Ruby 1.8.7) - RECOMMENDED
+* *Optional* Make sure that third-party gem documentations are not installed, since they take a long time. Some of the "echo" commands may fail, but don't worry, its enough if one of these commands succeeds, and anyways this is an optional step that reduces your download time and doesn't affect the installer:
+```
+echo gem: --no-ri --no-rdoc > "C:\Documents and Settings\All Users\gemrc"
+echo gem: --no-ri --no-rdoc > "C:\Documents and Settings\All Users\Application Data\gemrc"
+echo gem: --no-ri --no-rdoc > "C:\gemrc"
+echo gem: --no-ri --no-rdoc > "C:\Program Files\gemrc"
+echo gem: --no-ri --no-rdoc > "C:\ProgramData\gemrc"
+```
+* Update RubyGems version
+```
+gem install rubygems-update -v 1.8.25
+update_rubygems
+gem install bundler -v 1.2.5
+```
+* Download RapidFTR code:
+`git clone https://github.com/rapidftr/RapidFTR.git`
+* Install gems:
+`bundle install`
 
-There are multiple ways to install ruby in windows. Below is the suggested approach which uses railsinstaller (http://railsinstaller.org) which will bundle Ruby along with git, sqlite, devkit etc,.
-* Download the railsinstaller from railsinstaller.org "here":http://rubyforge.org/frs/download.php/75114/railsinstaller-1.3.0.exe
-* By default rails installer comes with 1.7.2 ruby gems version. Update your gems version to latest one by using the command 
-@gem update@
-
-h3. Ruby 1.8.7(If you already have git installed and don't want to install executable from railsinstaller.org)
-* Try "RubyInstaller":http://rubyinstaller.org/downloads/. Make sure you check the "add Ruby to path..." checkbox
-* You'll also need to install the "DevKit":http://wiki.github.com/oneclick/rubyinstaller/development-kit if you want hpricot to install
-
-h3. Java6
-* Install Java6 from "here":http://www.oracle.com/technetwork/java/javase/downloads/jdk6u38-downloads-1877406.html
-
-h3. CouchDB 
-* Here are some links to installers at the time of writing this wiki:
-** "Apache":http://people.apache.org/~dch/dist/
-*** "CouchDB 1.1.1":http://people.apache.org/~dch/dist/1.1.1/setup-couchdb-1.1.1_js185_otp_R14B03+fix-win32-crypto.exe
-** "GitHub Downloads":https://github.com/dch/couchdb/downloads
-*** "CouchDB 1.1.1":https://github.com/downloads/dch/couchdb/setup-couchdb-1.1.1_js185_otp_R14B03+fix-win32-crypto.exe
-* Remember to start it :)
-
-h3. Git
-* Git is bundled with rails installer by default. So, no need to install it separately.
-* The Git Bash command line is a fairly pleasant replacement for the Windows command line- it's recommended you do everything else you can in this environment.
-* Clone our GitHub Repository: @git://github.com/rapidftr/RapidFTR.git@
-
-h3. Set up the database
-
-Move to the root of the RapidFTR project directory, and run the following.
-
-@rake couchdb:create@ # to create dev databases
-@rake couchdb:create RAILS_ENV=cucumber@ # to create cucumber databases
-@rake db:seed@ # to create a default admin user, rapidftr/rapidftr, in the dev environment
-
-Note that each time a new database is added to the application (this won't happen often) you'll have to rerun the @rake couchdb:create@ command.
-
-h3. Installing ImageMagick
-
-* Install ImageMagick from "here":http://www.imagemagick.org/script/binary-releases.php . This is useful for editing the photos. 
-
-h2. To run RapidFTR:
-
-To run RapidFTR, remember to start the dependencies couch and solr using the following commands
-* If you have installed couch from the above steps, start it from your Start -> All Programs -> Apache CouchDB -> Start CouchDB
-* Start solr from the Git Bash using the command @rake sunspot:clean_start SOLR_DATA_DIR="<Solr_data_dir>"@. Make sure that the path to the solr data dir doesn't have the special characters. This will run solr in foreground. Ex: rake sunspot:clean_start SOLR_DATA_DIR="C:\/"  
-* Open a new Git Bash window and go to the folder where your GitHub RapidFTR repo is and enter this command:
-@rails s@
-
-in a browser, go to: "http://localhost:3000":http://localhost:3000 and login with rapidftr/rapidftr
-
-CouchDB itself should be running here: "http://localhost:5984":http://localhost:5984
-You should also be able to see the built-in database admin tool, Futon, here: "http://localhost:5984/_utils/":http://localhost:5984/_utils/
-
-h2. Cucumber & RSPEC Tests:
-
-To run cucumber tests, type in the command line: @rake cucumber:all@
-To run a specific cucumber test use the command : @cucumber <path_to_feature>@
-To run rspec tests, type in the command line: @rake spec@
-To run a specific rspec test use, @rspec <path to the spec>@
+* Finally follow [[Initial Seeding and Running]]
