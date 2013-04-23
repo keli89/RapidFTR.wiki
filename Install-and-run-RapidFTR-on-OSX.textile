@@ -45,4 +45,4 @@ h3. RubyGems and Bundler
 
 h2. To run RapidFTR:
 
-* Follow [[Initial Setup for Development]]
+* Follow [[Initial Seeding and Running]]
