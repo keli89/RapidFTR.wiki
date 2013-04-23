@@ -14,10 +14,6 @@ h4. Child media methods
 "Show child photo":http://github.com/rapidftr/RapidFTR/wiki/API:-Show-child-photo
 "Download child audio":http://github.com/rapidftr/RapidFTR/wiki/API:-Download-child-audio
 
-h5. Form Sections
-
-"Fetch Form Sections":http://wiki.github.com/rapidftr/RapidFTR/API:-Fetch-form-sections
-
 h4. API Javascript Test
 
 "How to run JSpec tests":http://wiki.github.com/rapidftr/RapidFTR/how-to-run-jspec-tests
