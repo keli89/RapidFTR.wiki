@@ -2,10 +2,10 @@
 Returns a token (rftr_session_token) in the cookie header upon authentication.
 
 **URL:**
-http://localhost:3000/sessions
+http://localhost:3000/api/sessions
 
 **Formats:** 
-XML, JSON
+JSON
 
 **HTTP Method:**
 POST
