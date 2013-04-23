@@ -1,3 +1,12 @@
+## Common Notes
+
+* Only JSON is supported
+* All requests must be under "/api" namespace
+* Once logged in, an API session expires in one week
+* Session tokens are stored as encrypted cookies
+* Any API call which is not under "/api" is deprecated and needs to be ported
+* All API calls (except `/api/login`) MUST send the Cookie returned by `/api/login`
+
 ## `POST /api/login`
 
 ### Purpose:
