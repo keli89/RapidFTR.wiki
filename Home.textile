@@ -34,7 +34,7 @@ h4. Server Development
 * [[Install and run RapidFTR on OSX]]
 * [[Install and run RapidFTR on Linux]]
 * [[Install and run RapidFTR on Windows]]
-* [[Initial Setup for Development]]
+* [[Initial Seeding and Running]]
 * "Offline Installation in Ubuntu":wiki/Ubuntu-Offline-Installer-1580
 * "Offline Installation in Windows":wiki/Windows-Offline-Installer-1580
 
