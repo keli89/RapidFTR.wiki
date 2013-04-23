@@ -46,7 +46,7 @@ Destroy the active API session
 
 ### Input:
 
-* None. This call always kills only the currently active API session based on the session cookie
+* `Cookie` header
 
 ### Output:
 
