@@ -40,6 +40,7 @@ h4. Export data
 Export to csv
 Export to PDF
 Export to photowall
+
 h4. Search methods
 
 Basic search by name or unique id
