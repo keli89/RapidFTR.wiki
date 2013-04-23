@@ -2,7 +2,7 @@
 Returns child photos in the system.
 
 **URL:**
-http://localhost:3000/api/children/{:child_id}/{:photo_id}
+http://localhost:3000/api/children/{:child_id}/photo/{:photo_id}
 
 **Formats:** 
 JSON
