@@ -12,6 +12,8 @@ h3. Functional Overview
 
 ***
 h3. API
+
+* [[API v2.0]]
 * [[API Overview]]
 
 ***
