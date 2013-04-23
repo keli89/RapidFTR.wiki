@@ -8,8 +8,8 @@ h4. Children methods
 "Show single child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Show-single-child
 "Create child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Create-child-record
 "Update child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Update-child-record
-Bulk Create children
-Bulk Update children
+
+
 Set a photo as primary when creating or updating a child
 
 h5. Form Sections
