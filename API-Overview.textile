@@ -9,6 +9,11 @@ h4. Children methods
 "Create child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Create-child-record
 "Update child record":http://github.com/rapidftr/RapidFTR/wiki/API:-Update-child-record
 
+h4. Child media methods
+
+"Show child photo":http://github.com/rapidftr/RapidFTR/wiki/API:-Show-child-photo
+"Download child audio":http://github.com/rapidftr/RapidFTR/wiki/API:-Download-child-audio
+
 h5. Form Sections
 
 "Fetch Form Sections":http://wiki.github.com/rapidftr/RapidFTR/API:-Fetch-form-sections
