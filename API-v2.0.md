@@ -7,6 +7,8 @@
 * Any API call which is not under "/api" is deprecated and needs to be ported
 * All API calls (except `/api/login`) MUST send the Cookie returned by `/api/login`
 
+### for the complete API documentation take a look at the [Apigee interactive console](https://apigee.com/rapidftr/console/rapidftr)
+
 ## `POST /api/login`
 
 ### Purpose:
