@@ -26,7 +26,7 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 关于集成开发环境问题，因为代码太多个人建议可以装一个集成开发环境rubymine用来查看代码。
 
 # 开发阶段
-         首先需要在mingle上注册一个帐号，记得选择RapidFTR。 https://minglehosting.thoughtworks.com/rapidftr/users/registration/new 。如下链接是rapidftr开发者页面，https://minglehosting.thoughtworks.com/rapidftr/projects，
+首先需要在mingle上注册一个帐号，记得选择RapidFTR。 https://minglehosting.thoughtworks.com/rapidftr/users/registration/new 。如下链接是rapidftr开发者页面，https://minglehosting.thoughtworks.com/rapidftr/projects，
 
 采用mingle来管理整个项目。mingle是thoughtworks开发的管理story的一个工具。在极限编程中story＝task。你可以在mingle中找你想要完成的story。比如 Ready for Dev表示已经准备好进行开发，还没有人选。 IN Dev正在开发中。我们可以通过鼠标点击进入story的详细信息页面，如果想选某个Ready for Dev，assigned to  那里输入你注册的用户名，然后项目就会移入 In  Dev。不同颜色的story代表不同的story类型，如红色代表bug，页面侧面有说明。
 
