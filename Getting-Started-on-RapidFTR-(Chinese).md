@@ -9,11 +9,10 @@ RapidFTR是一个开源软件，全是由志愿者完成的, 由联合国紧急�
 RapidFTR是一个个很有意义的项目，可以帮助更多的人。比如说现在中国四川雅安地震，这样的软件就可以做很有意义的事情。希望更多的人可以加入这个项目，献出自己的一份力。项目是基于ruby on rails，数据库采用couchdb。对于ruby和ruby on rails的入门推荐一个很好的入门视频网站http://railsforzombies.org/。
 
 # why Rapidftr?
-
-这个一个公益项目，很有价值
-无论你是在工作还是学习，这是一个很好的学习机会，体验什么叫极限编程，什么叫TDD(test driver development)。而且可以跟各种外国人进行沟通。
-在你完成story的过程中，你从现在的代码中可以学到很多东西。
-ruby on rails 真的很有诱惑力，如果你曾经开发过web应用程序，你将会发现ruby on rails让一切变的简单。
+* 这个一个公益项目，很有价值
+*无论你是在工作还是学习，这是一个很好的学习机会，体验什么叫极限编程，什么叫TDD(test driver development)。而且可以跟各种外国人进行沟通。
+*在你完成story的过程中，你从现在的代码中可以学到很多东西。
+*ruby on rails 真的很有诱惑力，如果你曾经开发过web应用程序，你将会发现ruby on rails让一切变的简单。
  
 
 # 建立项目开发环境
