@@ -28,9 +28,9 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 开发阶段
          首先需要在mingle上注册一个帐号，记得选择RapidFTR。 https://minglehosting.thoughtworks.com/rapidftr/users/registration/new 。如下链接是rapidftr开发者页面，https://minglehosting.thoughtworks.com/rapidftr/projects，
 
-       采用mingle来管理整个项目。mingle是thoughtworks开发的管理story的一个工具。在极限编程中story＝task。你可以在mingle中找你想要完成的story。比如 Ready for Dev表示已经准备好进行开发，还没有人选。 IN Dev正在开发中。我们可以通过鼠标点击进入story的详细信息页面，如果想选某个Ready for Dev，assigned to  那里输入你注册的用户名，然后项目就会移入 In  Dev。不同颜色的story代表不同的storyy类型，如红色代表bug，页面侧面有说明。
+采用mingle来管理整个项目。mingle是thoughtworks开发的管理story的一个工具。在极限编程中story＝task。你可以在mingle中找你想要完成的story。比如 Ready for Dev表示已经准备好进行开发，还没有人选。 IN Dev正在开发中。我们可以通过鼠标点击进入story的详细信息页面，如果想选某个Ready for Dev，assigned to  那里输入你注册的用户名，然后项目就会移入 In  Dev。不同颜色的story代表不同的story类型，如红色代表bug，页面侧面有说明。
 
-       在你进行story之前，需要使用git来管理你的项目。git可以纪录你所做的改变。同时需要注册一个github帐号，通过如下链接进行配置，配置完之后就不用每次push都要输入密码了https://help.github.com/articles/set-up-git。注意这个链接里面有这么一句需要特别注意，
+在你进行story之前，需要使用git来管理你的项目。git可以纪录你所做的改变。同时需要注册一个github帐号，通过如下链接进行配置，配置完之后就不用每次push都要输入密码了https://help.github.com/articles/set-up-git。注意这个链接里面有这么一句需要特别注意，
 
         sudo mv git-credential-osxkeychain `dirname \`which git\``
 
@@ -58,6 +58,6 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 一般调用git commit的时候会自动调用git pull。对你目前的本地库进行一下更新也就是merge。很有可能别人对代码的改变会和你的代码产生影响。一般使用git pull --rebase人工进行merge。
 
-     一切完成之后就可以进行正式的开发了，你可以选择自己感兴趣的story。完成。记得每次准备push代码之前跑一遍所有的测试，保证程序的正确性。
+一切完成之后就可以进行正式的开发了，你可以选择自己感兴趣的story。完成。记得每次准备push代码之前跑一遍所有的测试，保证程序的正确性。
 
  
