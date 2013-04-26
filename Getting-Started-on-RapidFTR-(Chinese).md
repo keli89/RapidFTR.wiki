@@ -1,4 +1,4 @@
-什么是RapidFTR?
+# 什么是RapidFTR?
 
 RapidFTR是thoughtworks P3下面的一个项目。在紧急情况下，无论是自然灾害还是武力冲突，骚动导致孩子和他们的照顾者分开。使孩子容易受到暴力 经济和性剥夺和贩卖。现在使用的方式是用纸来纪录孩子的信息这样是很低效的。由于这样，很多珍贵的时间被浪费。
 
@@ -8,7 +8,7 @@ RapidFTR是一个开源软件，全是由志愿者完成的, 由联合国紧急�
 
 RapidFTR是一个个很有意义的项目，可以帮助更多的人。比如说现在中国四川雅安地震，这样的软件就可以做很有意义的事情。希望更多的人可以加入这个项目，献出自己的一份力。项目是基于ruby on rails，数据库采用couchdb。对于ruby和ruby on rails的入门推荐一个很好的入门视频网站http://railsforzombies.org/。
 
-why Rapidftr?
+# why Rapidftr?
 
 这个一个公益项目，很有价值
 无论你是在工作还是学习，这是一个很好的学习机会，体验什么叫极限编程，什么叫TDD(test driver development)。而且可以跟各种外国人进行沟通。
@@ -16,7 +16,7 @@ why Rapidftr?
 ruby on rails 真的很有诱惑力，如果你曾经开发过web应用程序，你将会发现ruby on rails让一切变的简单。
  
 
-建立项目开发环境
+# 建立项目开发环境
 Ruby on Rails + Android Mobile.
 
 https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
@@ -25,7 +25,7 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 关于集成开发环境问题，因为代码太多个人建议可以装一个集成开发环境rubymine用来查看代码。
 
-开发阶段
+# 开发阶段
          首先需要在mingle上注册一个帐号，记得选择RapidFTR。 https://minglehosting.thoughtworks.com/rapidftr/users/registration/new 。如下链接是rapidftr开发者页面，https://minglehosting.thoughtworks.com/rapidftr/projects，
 
 采用mingle来管理整个项目。mingle是thoughtworks开发的管理story的一个工具。在极限编程中story＝task。你可以在mingle中找你想要完成的story。比如 Ready for Dev表示已经准备好进行开发，还没有人选。 IN Dev正在开发中。我们可以通过鼠标点击进入story的详细信息页面，如果想选某个Ready for Dev，assigned to  那里输入你注册的用户名，然后项目就会移入 In  Dev。不同颜色的story代表不同的story类型，如红色代表bug，页面侧面有说明。
