@@ -14,7 +14,7 @@ RapidFTR是一个开源软件，全是由志愿者完成的, 由联合国紧急�
 
 RapidFTR是一个个很有意义的项目，可以帮助更多的人。比如说现在中国四川雅安地震，这样的软件就可以做很有意义的事情。希望更多的人可以加入这个项目，献出自己的一份力。项目是基于ruby on rails，数据库采用couchdb。对于ruby和ruby on rails的入门推荐一个很好的入门视频网站http://railsforzombies.org/。
 
-# why Rapidftr?
+# 为什么选择 Rapidftr?
 * 这个一个公益项目，很有价值
 * 无论你是在工作还是学习，这是一个很好的学习机会，体验什么叫极限编程，什么叫TDD(test driver development)。而且可以跟各种外国人进行沟通。
 * 在你完成story的过程中，你从现在的代码中可以学到很多东西。
@@ -59,7 +59,10 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 这个命令覆盖了我之前的git，我的git就这样没了。正确的命令应该是sudo mv git-credential-osxkeychain usr\bin 放在和git一个文件夹里面就可以了。
 
+关于public和private key的生成可以参考如下页面
 
+
+https://help.github.com/articles/generating-ssh-keys。页面生成之后就可以不用每次push都要输入密码了。
 
 关于terminal建议大家安装iTerm2,这个软件可以有一些颜色的设置，这样比如git diff这样的命令看起来会稍微好一些。
 
@@ -80,5 +83,7 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 
 一切完成之后就可以进行正式的开发了，你可以选择自己感兴趣的story。完成。记得每次准备push代码之前跑一遍所有的测试，保证程序的正确性。
+
+
 
  
