@@ -87,5 +87,6 @@ https://help.github.com/articles/generating-ssh-keys。页面生成之后就可�
 一切完成之后就可以进行正式的开发了，你可以选择自己感兴趣的story。完成。记得每次准备push代码之前跑一遍所有的测试，保证程序的正确性。
 
 
+你也可以考虑加入我们的IRC group同我们进行交谈。 可以使用客户端collaquy/ pidgin。或者使用网页版，网页地址是irc.freenode.net 加入频道#rapidftr。
 
  
