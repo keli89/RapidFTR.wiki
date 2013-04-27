@@ -43,7 +43,9 @@ https://github.com/rapidftr/RapidFTR/wiki/Install-and-run-RapidFTR-on-OSX
 
 
 
-在你进行story之前，需要使用git来管理你的项目。git可以纪录你所做的改变。同时需要注册一个github帐号，通过如下链接进行配置，配置完之后就不用每次push都要输入密码了https://help.github.com/articles/set-up-git。注意这个链接里面有这么一句需要特别注意，
+在你进行story之前，需要使用git来管理你的项目。git可以纪录你所做的改变。同时需要注册一个github帐号，通过如下链接进行配置，配置完之后就不用每次push都要输入密码了https://help.github.com/articles/set-up-git。
+
+注意这个链接里面有这么一句需要特别注意：
 
         sudo mv git-credential-osxkeychain `dirname \`which git\``
 
