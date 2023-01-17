@@ -7,6 +7,7 @@ _for example, we have a pool of numbers from +3760000 to +3769999_
  
 * For autotests there will be a pool from 5000 to 5999 - the first pool and from 6000 to 6999 the second pool
 
-Android pool: from 9000 to 9333
-Ios pool: from 9334 to 9666
-Backend pool: from 9667 to 9999
+* Android pool: from 9000 to 9333
+* Ios pool: from 9334 to 9666
+* Backend pool: from 9667 to 9999
+
